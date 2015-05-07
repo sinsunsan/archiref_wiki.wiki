@@ -1,7 +1,10 @@
+### iptables rules explanation
 
+* http://www.thegeekstuff.com/2011/06/iptables-rules-examples/
 
 ### How to log iptables 
 http://www.thegeekstuff.com/2012/08/iptables-log-packets/
+
 
 Example of a log
 ```
