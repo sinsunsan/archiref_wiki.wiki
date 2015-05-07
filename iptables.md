@@ -26,3 +26,5 @@ https://help.ubuntu.com/community/IptablesHowTo
 
 ### How to list iptables open ports 
 ``` iptables -L ```
+Or a more verbose version 
+```iptables --line -vnL```
