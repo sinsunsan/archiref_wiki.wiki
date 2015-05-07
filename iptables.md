@@ -38,3 +38,9 @@ Or a more verbose version
 
 ### how to open the 80 port
 http://www.binarytides.com/open-http-port-iptables-centos/
+
+### ufw uncomplicated firewall ubuntu 
+https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server
+
+### Export available iptables rules
+```iptables-save```
