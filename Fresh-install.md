@@ -2,19 +2,20 @@
 
 ### User management 
 
-* Change root PAssword 
+* **Change root PAssword**
 ```
 passwd root
 ```
-* Create your user user 
+* **Create your user user**
 ```
 adduser newuser
 ```
-* Add your user in the sudoers 
+* **Add your user in the sudoers**
 ```
 sudo adduser <username> sudo
 ```
-* Initialize apt-get database
+
+* **Initialize apt-get database**
 ```
 apt-get update
 ```
