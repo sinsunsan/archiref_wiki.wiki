@@ -1,4 +1,4 @@
-* How to log iptables 
+### How to log iptables 
 http://www.thegeekstuff.com/2012/08/iptables-log-packets/
 
 Example of a log
@@ -21,5 +21,8 @@ From http://www.thegeekstuff.com/2012/08/iptables-log-packets/
 > DPT= Indicates the destination port. In the 2nd line above, the destination port is 443. This indicates that the incoming HTTPS packets was dropped
 
 
-* ubuntu ressource on iptables 
+### ubuntu ressource on iptables 
 https://help.ubuntu.com/community/IptablesHowTo
+
+### How to list iptables open ports 
+``` iptables -L ```
