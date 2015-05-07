@@ -2,18 +2,18 @@ nmap -p 80 example.com
 
 Allow to say if a given port is open or not
 
-* List all open port
+* **List all open port**
 ```
 netstat -tulnp
 ```
-* Show if iptables port is open 
+* **Show if iptables port is open**
 ```
 iptables -L
 ```
-* Test a specific port from outside 
+* **Test a specific port from outside**
 ```
 telnet www.openbricks.io 80
 ```
 
-* how to log iptables 
+* **how to log iptables**
 http://www.thegeekstuff.com/2012/08/iptables-log-packets
