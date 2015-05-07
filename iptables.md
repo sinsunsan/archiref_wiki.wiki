@@ -47,3 +47,7 @@ https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-uf
 
 ### Export available iptables rules
 ```iptables-save```
+
+
+### Problem of blocking ssh access whiling wanting to clear the rules [not solved]
+* http://serverfault.com/questions/619530/iptables-f-locks-me-out-of-the-server-until-reboot-why 
