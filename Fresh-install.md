@@ -134,10 +134,9 @@ http://www.alsacreations.com/tuto/lire/622-Securite-firewall-iptables.html
 sudo iptables -I INPUT 5 -m limit --limit 5/min -j LOG --log-prefix "iptables denied: " --log-level 7
 ````
 
-****
-* **[[add a user account]]**
 
-* [[Bash not sourced problem]]
+****
+
 
 ### Installation of node.js 
 
@@ -154,3 +153,12 @@ Debug installation node
 
 * Forever
 https://github.com/foreverjs/forever
+
+
+****
+
+### Misc 
+
+* **[[add a user account]]**
+
+* [[Bash not sourced problem]]
