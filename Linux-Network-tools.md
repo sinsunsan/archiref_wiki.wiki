@@ -14,3 +14,6 @@ iptables -L
 ```
 telnet www.openbricks.io 80
 ```
+
+* how to log iptables 
+http://www.thegeekstuff.com/2012/08/iptables-log-packets
