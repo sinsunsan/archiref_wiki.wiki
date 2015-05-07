@@ -1,3 +1,5 @@
+
+
 ### How to log iptables 
 http://www.thegeekstuff.com/2012/08/iptables-log-packets/
 
@@ -28,3 +30,11 @@ https://help.ubuntu.com/community/IptablesHowTo
 ``` iptables -L ```
 Or a more verbose version 
 ```iptables --line -vnL```
+
+
+### Restart iptables service 
+
+``` service iptables restart```
+
+### how to open the 80 port
+http://www.binarytides.com/open-http-port-iptables-centos/
