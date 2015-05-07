@@ -29,7 +29,7 @@ http://www.cyberciti.biz/tips/linux-iptables-18-allow-mysql-server-incoming-requ
 
 ***
 
-* **lamp stack**
+### Install LAMP (Apache + Mysql + Php)
 
 ```
 // Lamp    
