@@ -1,4 +1,4 @@
-### Git install
+### Git
 
 * **Installation of git**
 
