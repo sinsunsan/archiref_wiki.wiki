@@ -1,3 +1,5 @@
+## Initial Setup
+
 ### User & password
 
 * **Change root password**   
@@ -40,6 +42,9 @@ To be able to become root by typing Sudo and your password
 
 * **Set vim as the default text editor** (necessary to do merge for example)
 
+***
+
+## Languages
 
 ### Node
 
@@ -85,9 +90,13 @@ apt-get install php5-curl
 
 #### Mysql
 
+***
+
+## Security - Backup - Monitoring
 
 ### Securisation 
 
+#### Iptables
 
 ### Cron 
 
