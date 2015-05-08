@@ -18,11 +18,15 @@
 
 `apt-get install nodejs`
 
-* **Installation of NPM**
+* **Installation of [NPM](https://www.npmjs.com/)** (To download node librairies)
 
 `apt-get install npm`
 
 * **Installation of [forever](https://github.com/foreverjs/forever)** (To keep the node process active)
 
 `npm install forever -g`
+
+* **Fix possible installation problems**
+
+     * http://stackoverflow.com/questions/26320901/cannot-install-nodejs-usr-bin-env-node-no-such-file-or-directory
 
