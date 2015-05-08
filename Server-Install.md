@@ -2,7 +2,7 @@
 
 * **Installation of git**
 
-`apt-get install git `
+`apt-get install git`
 
 * **Set up of git identifier** (necessary to push)
 
@@ -10,3 +10,19 @@
 `git config --global user.name "Sebastien Lucas"`
 
 * **Set vim as the default text editor** (necessary to do merge for example)
+
+
+### Node
+
+* **Installation of node.js**
+
+`apt-get install nodejs`
+
+* **Installation of NPM**
+
+`apt-get install npm`
+
+* **Installation of [forever](https://github.com/foreverjs/forever)** (To keep the node process active)
+
+`npm install forever -g`
+
