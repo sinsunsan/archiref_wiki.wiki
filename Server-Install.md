@@ -1,3 +1,14 @@
+### User & password
+
+* **Change root password**
+`passwd root`
+
+* **Create your user**
+`adduser newuser`
+
+* **Add your user in the sudoers** (To be able to becom root by typing Sudo and your password)
+`sudo adduser <username> sudo`
+
 ### Git
 
 * **Installation of git**
