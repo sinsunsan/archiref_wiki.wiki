@@ -52,7 +52,6 @@ To be able to become root by typing Sudo and your password
    * *Activate [mod_rewrite](http://www.apache-mod-rewrite.fr/verification-installation-mod-rewrite
 )* (to allow url rewriting)    
 ````
-shell
 ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load
 service apache2 restart
 ````
