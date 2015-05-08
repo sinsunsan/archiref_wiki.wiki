@@ -17,7 +17,7 @@ To be able to become root by typing Sudo and your password
 
 * **Generic the server public key**
 
-* **Copy server keys on remote server or services (github, other server...)
+* **Copy server keys on remote server or services** (github, other server...)
 
 ### Environment 
 
@@ -59,22 +59,19 @@ To be able to become root by typing Sudo and your password
 
 ### Lamp (Linux - Apache - Mysql - Php)
 
-* *Install Lamp*        
+* **Install Lamp**        
 `sudo apt-get install apache2 php5 mysql-server libapache2-mod-php5 php5-mysql`
 
 
 #### Apache
 
-* *Activate [mod_rewrite](http://www.apache-mod-rewrite.fr/verification-installation-mod-rewrite
-)* (to allow url rewriting)      
+* **Activate [mod_rewrite](http://www.apache-mod-rewrite.fr/verification-installation-mod-rewrite
+)** To allow url rewriting        
  
 ````
 ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load
 service apache2 restart
 ````
-
-* 
-
 
 #### Php
 
