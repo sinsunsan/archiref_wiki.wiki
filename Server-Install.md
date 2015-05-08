@@ -13,7 +13,7 @@ To be able to become root by typing Sudo and your password
 
 ### SSH 
 
-* **Copy you public key to authorized keys**
+* **Copy your public key to authorized keys** To connect to the server via ssh without password
 
 * **Generic the server public key**
 
