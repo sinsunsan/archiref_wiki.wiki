@@ -43,5 +43,5 @@ To be able to become root by typing Sudo and your password
 
      * http://stackoverflow.com/questions/26320901/cannot-install-nodejs-usr-bin-env-node-no-such-file-or-directory
 
-#### Lamp install (Linux - Apache - Mysql - Php)
+#### Lamp (Linux - Apache - Mysql - Php)
 
