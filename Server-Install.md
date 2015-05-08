@@ -6,7 +6,7 @@
 * **Create your user**    
 `adduser newuser`
 
-* **Add your user in the sudoers** 
+* **Add your user in the sudoers**     
 To be able to become root by typing Sudo and your password   
 
 `sudo adduser <username> sudo`
