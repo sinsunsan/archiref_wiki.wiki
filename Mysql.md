@@ -95,3 +95,7 @@ mysqldump -u UTILISATEUR -p MOTDEPASSE BASEDEDONNEES | ssh utilisateur:motdepass
 ### Allow remote access to a mysql database server 
 
 * http://www.cyberciti.biz/tips/how-do-i-enable-remote-access-to-mysql-database-server.html
+
+### How to setup mysql loging 
+
+* http://www.pontikis.net/blog/how-and-when-to-enable-mysql-logs
