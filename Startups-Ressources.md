@@ -34,6 +34,10 @@ https://github.com/sinsunsan/archiref_wiki/wiki/SaaS-Service
 
 ### Find funding 
 
+### Funding tools and calculator 
+
+* https://smartasset.com/infographic/startup
+
 ### Funding networks (relation between investors and startups)
 
 * https://www.reseaufinancierfrancais.com/
