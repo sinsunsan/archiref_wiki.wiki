@@ -5,6 +5,7 @@
 * http://www.awwwards.com/
 * http://land-book.com/ Landing page gallery
 * http://www.uiparade.com/ UI element inspirations
+* http://creativepool.com/
 
 ### Style Guide 
 
