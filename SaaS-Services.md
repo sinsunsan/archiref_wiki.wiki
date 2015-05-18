@@ -86,4 +86,8 @@
 * https://zapier.com
 * https://ifttt.com/
 
-test
+### Emailing, newsletter 
+
+* http://mailchimp.com/
+* https://sendgrid.com
+* http://www.aweber.com/
