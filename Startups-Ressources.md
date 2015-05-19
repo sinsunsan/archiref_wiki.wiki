@@ -142,6 +142,10 @@ Screenflow the best screencast software
 
 http://www.constructionmarketing.org/swot-analysis
 
+### Pitch deck 
+
+* http://alexanderjarvis.com/blog/2015/05/19/pitch-deck-collection-from-vc-funded-startups/
+
 ### Monetization 
 
 * http://monetizepros.com
