@@ -119,3 +119,14 @@ Result
   <div>Nice dynamic mixin call !</div>
 </div>
 ````
+
+### Dynamic attributes 
+````jade
+- var customAttributes = {'set-nav-pattern': true, 'calamar': "setCalamar()"}
+div(class="blue")&attributes(customAttributes)
+````
+
+Result 
+````html
+<div class="blue" set-nav-pattern="set-nav-pattern" calamar="setCalamar()"></div>
+````
