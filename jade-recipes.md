@@ -89,7 +89,7 @@ p(class="klj" sdsd="#{t}")(title=s)(blang=z)
 
 ### Dynamic Mixin call
 
-````
+````jade
 
 mixin blue
   div(class="blue") Blue
