@@ -121,6 +121,7 @@ Result
 ````
 
 ### Dynamic attributes 
+http://jade-lang.com/reference/attributes/
 ````jade
 - var customAttributes = {'set-nav-pattern': true, 'calamar': "setCalamar()"}
 div(class="blue")&attributes(customAttributes)
