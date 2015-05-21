@@ -128,5 +128,5 @@ div(class="blue")&attributes(customAttributes)
 
 Result 
 ````html
-<div class="blue" set-nav-pattern="set-nav-pattern" calamar="setCalamar()"></div>
+<div class="blue" set-nav-pattern calamar="setCalamar()"></div>
 ````
