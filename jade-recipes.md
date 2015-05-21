@@ -108,3 +108,14 @@ mixin para(type)
 +para('blue')
 +para('red')
 ````
+
+Result 
+````html
+
+<div class="blue">Blue
+  <div>Nice dynamic mixin call !</div>
+</div>
+<div class="red">red
+  <div>Nice dynamic mixin call !</div>
+</div>
+````
