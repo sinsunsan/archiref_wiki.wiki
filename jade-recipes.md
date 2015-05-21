@@ -45,7 +45,7 @@ options: {
             },
 
 ````
-#{link.title} will be available   
+`#{link.title}` will be available   
 Potentially we can load sevral data objects   
 
 ### Multiline js in jade (work in progress)   
