@@ -88,7 +88,7 @@ p(class="klj" sdsd="#{t}")(title=s)(blang=z)
 
 
 ### Dynamic Mixin call
-
+http://stackoverflow.com/questions/24392055/jade-templates-dynamically-calling-a-mixin?rq=1
 ````jade
 
 mixin blue
