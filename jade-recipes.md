@@ -86,3 +86,25 @@ p(class="klj" sdsd="#{t}")(title=s)(blang=z)
           such as <em>tj@vision-media.ca</em>.
 ````
 
+
+### Dynamic Mixin call
+
+````
+
+mixin blue
+  div(class="blue") Blue
+    block
+
+mixin red
+  div(class="red") red
+    block
+
+mixin para(type)
+  - console.log(type);
+  +#{type}()
+    div Nice dynamic mixin call !
+
+
++para('blue')
++para('red')
+````
