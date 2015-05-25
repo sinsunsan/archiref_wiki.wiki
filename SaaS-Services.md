@@ -20,6 +20,10 @@
 
 * https://buysellads.com
 
+### Gif 
+
+* http://gifdeck.in/ convert slideshare powerpoint to animated gif
+
 ### Blog 
 
 * https://ghost.org
