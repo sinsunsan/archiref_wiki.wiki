@@ -126,6 +126,10 @@ Screenflow the best screencast software
 * www.cosyworking.com
 * https://www.officeriders.com/ coworking in private apartment
 
+### Landing page 
+
+* http://www.strikingly.com/s/pages/565720/edit?s=1434362826869
+
 ### Computer Hardware
 
 #### Paris
