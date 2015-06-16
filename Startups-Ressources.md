@@ -166,3 +166,7 @@ http://www.constructionmarketing.org/swot-analysis
 ### Ask questions to your users and prospects with online forms and surveys
 * http://www.typeform.com/
 * http://www.google.com/forms/about/
+
+### Legal 
+
+* https://github.com/jurismatic/jurismatic Opensource legal document for french startups
