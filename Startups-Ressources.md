@@ -2,7 +2,6 @@
 * https://medium.com/everything-about-startups-and-entrepreneurship/300-awesome-free-things-e07b3cd5fd5b
 
 ### Organization tools 
-Hi
 ### Get your product know
 
 * http://www.producthunt.com/ Daily homepage with new products and a vote system like digg
