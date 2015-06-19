@@ -7,6 +7,9 @@
 * http://www.restapitutorial.com/lessons/whatisrest.html
 * http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 
+### Test API 
+http://requestb.in Allow to test API 
+
 ### Rest API standard / Best practices
 
 
