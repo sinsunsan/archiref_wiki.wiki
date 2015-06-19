@@ -1,1 +1,7 @@
 * http://www.tiltology.co/ / Videos that use the gyroscop of the camera...
+
+
+### Opensource Music 
+
+* https://www.youtube.com/audiolibrary/music Library of opensource music 
+* http://opensourcemusic.com/
