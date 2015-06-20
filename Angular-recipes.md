@@ -96,6 +96,10 @@ In both cases, you can communicate with any directive as well...
 https://www.youtube.com/watch?v=1OALSkJGsRw
 
 ***
+* **Get the old and new value with ng-change**
+http://stackoverflow.com/questions/26621104/ng-change-get-new-value-and-original-value
+
+***
 * **Hide an element before ng-show ng-hide has taken controll** 
 
 You can use the same ng-hide ng-show classes that are used by ng-show, ng-hide directives. 
