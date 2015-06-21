@@ -49,6 +49,7 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 * https://icomoon.io / A classic but bad designed app UI
 
 #### General Fonts library
+
 * https://www.iconfinder.com/
 * http://fortawesome.github.io/Font-Awesome
 * https://github.com/thesabbir/simple-line-icons/blob/master/README.md
@@ -65,6 +66,7 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 * http://www.flaticon.com Huge database of icon fonts
 
 ### Fonts howto
+
 * Unicode geometric caracters     
 http://copypastecharacter.com/graphic-shapes    
 and the way to use it      
@@ -95,3 +97,8 @@ http://css-tricks.com/triangle-with-shadow/
 ### Designers 
 
 * http://5questionsfor100designers.com/pdf/#1
+
+
+### UX - UI Ressources 
+
+* http://www.uxmatters.com/topics/
