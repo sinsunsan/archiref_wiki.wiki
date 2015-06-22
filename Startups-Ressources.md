@@ -1,6 +1,12 @@
 ### Similar lists 
 * https://medium.com/everything-about-startups-and-entrepreneurship/300-awesome-free-things-e07b3cd5fd5b
 
+
+### Startups platforms 
+
+* https://www.techinasia.com
+* https://www.crunchbase.com
+
 ### Organization tools 
 ### Get your product know
 
