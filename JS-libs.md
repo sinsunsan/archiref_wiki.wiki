@@ -3,6 +3,10 @@
 * **php.js** : Port useful php functions in javascript   
 http://phpjs.org/   
 
+### Infinite loading
+* **infinity** Airbnb version of the infinite loader
+https://github.com/airbnb/infinity
+
 #### Events 
 
 * **jquery-mousewheel** : A jQuery plugin that adds cross-browser mouse wheel support.   
