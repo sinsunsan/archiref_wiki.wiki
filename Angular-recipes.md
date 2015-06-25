@@ -114,3 +114,9 @@ This way, when the value that is evaluated by ng-hide will be used, it will remo
 ### **use controller inheritance with controller as syntax** 
 
 http://stackoverflow.com/questions/26351163/how-to-inherit-from-base-controller-using-controller-as-syntax
+
+### Combine promises 
+
+What if we want to resolve when all promises have been resolved ? 
+
+https://www.jonathanfielding.com/combining-promises-angular/
