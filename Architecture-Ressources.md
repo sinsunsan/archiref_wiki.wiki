@@ -39,4 +39,7 @@
 
 ### Architecture & Collaboration 
 
-* http://www.ikeahackers.net/
+* http://www.ikeahackers.net
+* http://www.wikihouse.cc/
+* www.openbricks.io
+* 
