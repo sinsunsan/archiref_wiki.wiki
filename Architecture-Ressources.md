@@ -44,7 +44,7 @@
 * www.openbricks.io
 
 
-### Achitecture jobs 
+### Architecture jobs 
 
 * https://twitter.com/archinectjobs
 * https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
