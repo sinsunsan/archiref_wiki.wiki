@@ -47,6 +47,7 @@
 ### Architecture jobs 
 
 * https://twitter.com/archinectjobs
-* https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
+* #architecturejobs 
+https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
 * https://twitter.com/designjobsboard
 * https://twitter.com/DezeenJobs
