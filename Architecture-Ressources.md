@@ -51,3 +51,9 @@
 https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
 * https://twitter.com/designjobsboard
 * https://twitter.com/DezeenJobs
+
+
+### Architecture hashtags 
+
+* https://twitter.com/hashtag/teamarchi
+* https://twitter.com/hashtag/architecturejobs
