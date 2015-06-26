@@ -42,4 +42,11 @@
 * http://www.ikeahackers.net
 * http://www.wikihouse.cc/
 * www.openbricks.io
-* 
+
+
+### Achitecture jobs 
+
+* https://twitter.com/archinectjobs
+* https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
+* https://twitter.com/designjobsboard
+* https://twitter.com/DezeenJobs
