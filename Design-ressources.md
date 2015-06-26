@@ -1,4 +1,3 @@
-
 ### Inspirations
 
 * http://www.thefwa.com/
@@ -7,6 +6,10 @@
 * http://www.uiparade.com/ UI element inspirations
 * http://creativepool.com/
 
+### Projet showcase 
+
+* The resign of google news
+http://googlenews.gkvasnikov.com/
 
 ### Free templates
 
