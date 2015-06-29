@@ -17,6 +17,12 @@
 
 * https://readme.io/
 
+
+### Forms 
+
+* Nicer than google foms 
+https://admin.typeform.com
+
 ### Monetization 
 
 * https://buysellads.com
@@ -66,12 +72,20 @@
 
 * https://aircall.io/
 
+
+
+
+***
+
+## Admin Sys 
+
 ### Mails 
 
 * https://mailtrap.io Mails testing in development
+* https://mandrillapp.com
+* https://sendgrid.com/
 
 ### PAAS : Platform as A Service, 
-
 
 ### Cloud computing 
 * https://modulus.io/pricing node.js + mongodb
@@ -101,3 +115,7 @@
 ### Hiring 
 
 * http://www.workable.com/pricing
+
+### Twitter 
+
+* 
