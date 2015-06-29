@@ -8,10 +8,7 @@
 * https://prismic.io/dashboard/
 * https://beegit.com/
 
-### Web sockets 
 
-* https://pusher.com/
-* https://www.firebase.com/how-it-works.html
 
 ### Documentations for developpers
 
@@ -79,7 +76,7 @@ https://admin.typeform.com
 
 ## Admin Sys 
 
-### Mails 
+### Mails for transactional mails 
 
 * https://mailtrap.io Mails testing in development
 * https://mandrillapp.com
@@ -95,6 +92,11 @@ https://admin.typeform.com
 * http://www.baasbox.com/features
 * https://www.firebase.com/
 
+### Web sockets 
+
+* https://pusher.com/
+* https://www.firebase.com/how-it-works.html
+
 ### PDF, documents 
 
 * https://cloud.gonitro.com
@@ -106,16 +108,26 @@ https://admin.typeform.com
 * https://zapier.com
 * https://ifttt.com/
 
+
+***
+
+## Marketing
+
+
 ### Emailing, newsletter 
 
 * http://mailchimp.com/
 * https://sendgrid.com
 * http://www.aweber.com/
 
+### Twitter 
+
+* https://clicktotweet.com Make a shareable message you would like to tweet about
+
+***
+
+## Team
 ### Hiring 
 
 * http://www.workable.com/pricing
 
-### Twitter 
-
-* 
