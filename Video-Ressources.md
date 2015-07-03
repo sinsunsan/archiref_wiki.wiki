@@ -5,6 +5,9 @@
 
 * https://www.youtube.com/audiolibrary/music Library of opensource music 
 * http://opensourcemusic.com
+* https://licensing.jamendo.com
+* http://freemusicarchive.org/
+
 
 
 ### Utilities 
