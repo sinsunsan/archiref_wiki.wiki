@@ -11,6 +11,12 @@
 * http://www.fubiz.net
 * http://architecturelab.net/
 
+### Architecture Details 
+* http://archidrawings.info/page/2
+
+### Architecture travel 
+* http://www.architravel.com/
+
 #### French 
 * www.lecourrierdelarchitecte.com
 
