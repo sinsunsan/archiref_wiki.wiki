@@ -174,7 +174,8 @@ http://www.constructionmarketing.org/swot-analysis
 
 ### Legal 
 
-* https://github.com/jurismatic/jurismatic Opensource legal document for french startups
+* http://www.jurismatic.com/ https://github.com/jurismatic/jurismatic Opensource legal document for french startups
+* 
 
 ### hiring 
 
