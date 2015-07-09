@@ -10,7 +10,10 @@
 ### Organization tools 
 ### Get your product know
 
-* http://www.producthunt.com/ Daily homepage with new products and a vote system like digg
+* http://www.producthunt.com
+Daily homepage with new products and a vote system like digg
+* http://www.lessuricates.fr
+
 
 ### Startups advices 
 
