@@ -54,6 +54,10 @@ https://admin.typeform.com
 * https://slack.com/
 * https://www.hipchat.com
 
+
+### Video 
+* http://www.videoscribe.co/ now http://www.sparkol.com/
+
 ### Invoices
 
 * http://invoice2go.com/
@@ -130,4 +134,3 @@ https://admin.typeform.com
 ### Hiring 
 
 * http://www.workable.com/pricing
-
