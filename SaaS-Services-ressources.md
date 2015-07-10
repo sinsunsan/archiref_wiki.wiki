@@ -56,7 +56,9 @@ https://admin.typeform.com
 
 
 ### Video 
-* http://www.videoscribe.co/ now http://www.sparkol.com/
+
+* http://www.videoscribe.co
+* http://www.sparkol.com
 
 ### Invoices
 
