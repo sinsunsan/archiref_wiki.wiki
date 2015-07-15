@@ -14,6 +14,11 @@
 ### Architecture Details 
 * http://archidrawings.info/page/2
 
+### Architecture > consumer relation plateform 
+
+* http://www.arcbazar.com/
+* https://www.monmaitrecarre.com/
+
 ### Architecture travel 
 * http://www.architravel.com/
 
