@@ -15,7 +15,7 @@
 ### Architcture institutions
 
 * http://www.citechaillot.fr [fr]
-* http://www.uia.archi
+* http://www.uia.archi International union of architects
 
 ### Architecture Details 
 * http://archidrawings.info/page/2
