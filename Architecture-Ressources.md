@@ -26,10 +26,6 @@
 ### Architecture Details 
 * http://archidrawings.info/page/2
 
-### Architecture > consumer relation plateform 
-
-* http://www.arcbazar.com/
-* https://www.monmaitrecarre.com/
 
 ### Architecture travel 
 * http://www.architravel.com/
@@ -71,12 +67,19 @@
 
 ### Architecture jobs 
 
+#### Platforms and social 
+
 * https://twitter.com/archinectjobs
 * #architecturejobs 
 https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
 * https://twitter.com/designjobsboard
 * https://twitter.com/DezeenJobs
 
+
+#### Architecture > consumer plateform 
+
+* http://www.arcbazar.com/
+* https://www.monmaitrecarre.com/
 
 ### Architecture hashtags 
 
