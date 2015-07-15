@@ -1,6 +1,5 @@
 ### Architecture Plaforms
 
-#### UK, US, International
 * http://www.archdaily.com / US
 * http://www.architizer.com / US
 * http://www.dezeen.com/ Architecture and design / UK
@@ -10,12 +9,19 @@
 * www.designboom.com
 * http://www.fubiz.net
 * http://architecturelab.net/
+* http://inhabitat.com/
+* www.lecourrierdelarchitecte.com / France
 
 
 ### Architcture institutions
 
 * http://www.citechaillot.fr [fr]
 * http://www.uia.archi International union of architects
+
+### Architects profesionnals association 
+
+* http://www.saibd.co.za/ [South Africa]
+* http://www.architectes.org/ [France]
 
 ### Architecture Details 
 * http://archidrawings.info/page/2
@@ -28,14 +34,16 @@
 ### Architecture travel 
 * http://www.architravel.com/
 
-#### French 
-* www.lecourrierdelarchitecte.com
-
 ### Product catalogue
+
 * www.architonic.com
-* http://www.wikihouse.cc/
 * www.archiproducts.com
 * www.archiexpo.com
+
+### Opensource projects
+
+* http://www.wikihouse.cc/
+* http://www.openbricks.io
 
 ### Fairs, festivals
 
