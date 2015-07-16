@@ -81,6 +81,10 @@ https://github.com/sinsunsan/archiref_wiki/wiki/SaaS-Service
 ### USA
 * https://www.fundable.com
 
+### Guides and tuto about crowdfunding 
+
+* http://www.cowfunding.fr/uploads/media/media_file/crowdfundingweb-131004072834-phpapp01-15.pdf
+
 ****
 ### Find freelance
 
