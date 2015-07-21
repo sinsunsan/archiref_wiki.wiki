@@ -137,3 +137,7 @@ https://admin.typeform.com
 
 * http://www.workable.com/pricing
 * https://www.lever.co/
+
+### Translation services 
+
+* http://www.verbalizeit.com/pricing/
