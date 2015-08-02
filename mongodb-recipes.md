@@ -26,6 +26,10 @@ http://localhost:28017
 
 will show detail on current operation (if mongod is running on 28017 port)
 
+### Log all queries for debuging 
+
+http://stackoverflow.com/questions/15204341/mongodb-logging-all-queries
+
 ### Do a simple query with ObjectId
 So put the "" around the id but not arout ObjectId (which is a js function)
 ```js
