@@ -30,6 +30,18 @@ will show detail on current operation (if mongod is running on 28017 port)
 
 http://stackoverflow.com/questions/15204341/mongodb-logging-all-queries
 
+One of the solution tell to start mongodb 
+
+```
+mongod --profile=1 --slowms=1 &
+```
+--slowms=1 mean all query are slow query as we give a threhold of 1ms (all query take more time)
+
+Thus the log will be outputed to 
+````
+/var/log/mongodb/mongodb.log
+tail -f /var/log/mongodb/mongodb.log
+```
 ### Do a simple query with ObjectId
 So put the "" around the id but not arout ObjectId (which is a js function)
 ```js
