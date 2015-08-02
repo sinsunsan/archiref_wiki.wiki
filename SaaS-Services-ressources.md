@@ -2,6 +2,7 @@
 * https://mmonit.com/monit/#mmonit
 * js error tracking https://errorception.com/pricing
 * https://trackjs.com
+* https://www.datadoghq.com/pricing/
 
 ### Content Editing 
 
