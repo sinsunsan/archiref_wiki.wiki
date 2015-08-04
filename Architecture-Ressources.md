@@ -18,6 +18,10 @@
 * http://www.citechaillot.fr [fr]
 * http://www.uia.archi International union of architects
 
+### Architecture competitions 
+
+* https://www.cocontest.com/#!en/home
+
 ### Architects profesionnals association 
 
 * http://www.saibd.co.za/ [South Africa]
