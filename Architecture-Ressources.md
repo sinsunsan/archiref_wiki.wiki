@@ -1,8 +1,8 @@
 ### Landscape Platforms
 
-* http://www.landezine.com/
+* http://www.landezine.com/ Not a lot of profile, but high quality
 * http://worldlandscapearchitect.com/
-* http://land8.com/
+* http://land8.com/ Join 17,000 Landscape Architects from across the globe (a lot of bad projects) the profile zone need to have an account, the signup process is hard.
 
 ### Architecture Platforms
 
