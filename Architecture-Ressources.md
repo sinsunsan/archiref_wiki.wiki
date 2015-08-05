@@ -23,6 +23,7 @@ Recommandation of architecture sites.
 ### Architecture drawings 
 
 * http://drawingarchitecture.tumblr.com/
+
 ### Architecture institutions
 
 * http://www.citechaillot.fr [fr]
@@ -77,7 +78,8 @@ Recommandation of architecture sites.
 * http://www.ikeahackers.net
 * http://www.wikihouse.cc/
 * www.openbricks.io
-
+* http://birmingham-colab.org/
+* http://www.pezestudio.org/
 
 ### Architecture jobs 
 
