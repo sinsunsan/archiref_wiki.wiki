@@ -12,6 +12,8 @@
 * http://inhabitat.com/
 * www.lecourrierdelarchitecte.com / France
 
+Recommandation of architecture sites.
+* http://www.quora.com/What-are-the-best-websites-for-architecture-students
 
 ### Architcture institutions
 
