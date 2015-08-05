@@ -1,4 +1,10 @@
-### Architecture Plaforms
+### Landscape Platforms
+
+* http://www.landezine.com/
+* http://worldlandscapearchitect.com/
+* http://land8.com/
+
+### Architecture Platforms
 
 * http://www.archdaily.com / US
 * http://www.architizer.com / US
