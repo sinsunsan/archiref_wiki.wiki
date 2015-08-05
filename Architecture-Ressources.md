@@ -90,3 +90,8 @@ https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
 
 * https://twitter.com/hashtag/teamarchi
 * https://twitter.com/hashtag/architecturejobs
+
+
+### Architecture students
+
+* http://pitcrit.tumblr.com/
