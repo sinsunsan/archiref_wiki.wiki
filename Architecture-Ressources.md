@@ -15,7 +15,15 @@
 Recommandation of architecture sites.
 * http://www.quora.com/What-are-the-best-websites-for-architecture-students
 
-### Architcture institutions
+
+### Architecture blogs 
+
+* http://archidialog.com/page/2/ / Decrypt the architecture inspirations process
+
+### Architecture drawings 
+
+* http://drawingarchitecture.tumblr.com/
+### Architecture institutions
 
 * http://www.citechaillot.fr [fr]
 * http://www.uia.archi International union of architects
