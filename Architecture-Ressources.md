@@ -25,6 +25,7 @@ Recommandation of architecture sites.
 ### Architecture blogs 
 
 * http://archidialog.com/page/2/ / Decrypt the architecture inspirations process
+* http://youngarchitect.com/category/architecture-student/ A blog for architecture students 
 
 ### Architecture drawings 
 
