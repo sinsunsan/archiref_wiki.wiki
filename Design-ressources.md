@@ -44,6 +44,9 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 * Neutral screen background http://subtlepatterns.com 
 * Blue vertigo / Catalogu of assets (images, sounds, icons) site http://www.bluevertigo.com.ar/
 * Pattern Library http://patterntap.com
+* List of 40 free images site https://medium.com/vantage/these-39-sites-have-amazing-stock-photos-you-can-use-for-free-4ddf3524e1d9
+* http://startupstockphotos.com/ Images of startups
+* http://thestocks.im/ Super photos gratuites
 
 ### Icons 
 
