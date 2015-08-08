@@ -14,6 +14,7 @@ http://googlenews.gkvasnikov.com/
 ### Free templates
 
 * http://www.invisionapp.com/do
+* http://reallygoodemails.com Email design
 
 ### Style Guide 
 
