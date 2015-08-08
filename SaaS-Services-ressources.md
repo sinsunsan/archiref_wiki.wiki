@@ -61,6 +61,8 @@ https://admin.typeform.com
 * http://www.videoscribe.co
 * http://www.sparkol.com
 
+* https://wistia.com Video hosting with control on appearance, call to Action...
+
 ### Invoices
 
 * http://invoice2go.com/
@@ -77,6 +79,9 @@ https://admin.typeform.com
 * https://aircall.io/
 
 
+### Press Relation 
+
+* https://www.hey.press Press lists as a service
 
 
 ***
