@@ -20,4 +20,4 @@
 ### Marketing and editors
 
 * [[SEO ressources]]
-* [[Content editor ressources]]
+* [Web-Marketing-Ressource]
