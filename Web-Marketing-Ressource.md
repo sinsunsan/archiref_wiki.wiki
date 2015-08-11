@@ -8,6 +8,9 @@
 *  How to choose blog subject in a rational way to improve content marketing effect
 https://blog.bufferapp.com/content-marketing-frameworks
 
+### Inspirations 
+
+* http://swiped.co/ Inspiration for copywriting
 
 ### Social media 
 
