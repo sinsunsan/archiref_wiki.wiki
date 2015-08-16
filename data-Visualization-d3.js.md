@@ -13,3 +13,12 @@
 * http://flare.prefuse.org/demo //  Good illustration of basic types
 * https://github.com/mbostock/d3/wiki/Gallery
 * http://bost.ocks.org/mike/example/ blog of d3 creators with explanation abot graph origin
+
+
+### Vizualisation types 
+
+#### Circles pack 
+* http://meghanhade.github.io/packedCircles/
+
+#### Image browser 
+* http://www.nytimes.com/newsgraphics/2014/02/14/fashion-week-editors-picks/
