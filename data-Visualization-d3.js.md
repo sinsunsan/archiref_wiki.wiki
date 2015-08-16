@@ -9,6 +9,8 @@
 
 #### Libs 
 
+* List of mike libraries http://bost.ocks.org/mike/
+
 * Cross filter multi dimensional filtering on huge dataset https://github.com/square/crossfilter
  
 ### Tools 
