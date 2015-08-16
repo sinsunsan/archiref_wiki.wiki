@@ -6,3 +6,9 @@
 
 * http://alignedleft.com/tutorials/
 * http://blog.visual.ly/creating-animations-and-transitions-with-d3-js/
+
+
+### Examples infography 
+
+* http://flare.prefuse.org/demo
+* https://github.com/mbostock/d3/wiki/Gallery
