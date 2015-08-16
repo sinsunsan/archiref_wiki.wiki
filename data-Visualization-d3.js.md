@@ -24,7 +24,7 @@ http://bl.ocks.org is a visualizer to gist file made by Mike Bostock the creator
 * http://flare.prefuse.org/demo //  Good illustration of basic types
 * https://github.com/mbostock/d3/wiki/Gallery
 * http://bost.ocks.org/mike/example/ blog of d3 creators with explanation abot graph origin
-
+* Mike examples on its gist visualisation system http://bl.ocks.org/mbostock
 
 ### Vizualisation types 
 
