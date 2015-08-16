@@ -43,3 +43,8 @@ http://bl.ocks.org is a visualizer to gist file made by Mike Bostock the creator
 ### Tree map 
 
 * http://bost.ocks.org/mike/treemap/ Zoomable tree map equivalent to circle pack zoomable but with rectangle, the map is split in rectangle which size is relative to their importance
+
+
+### Nice animation 
+
+* Spiral circle http://bl.ocks.org/mbostock/2472e84f78fd03df443f
