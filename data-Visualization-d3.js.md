@@ -10,5 +10,6 @@
 
 ### Examples infography 
 
-* http://flare.prefuse.org/demo
+* http://flare.prefuse.org/demo //  Good illustration of basic types
 * https://github.com/mbostock/d3/wiki/Gallery
+* http://bost.ocks.org/mike/example/ blog of d3 creators with explanation abot graph origin
