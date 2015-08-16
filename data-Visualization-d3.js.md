@@ -7,6 +7,11 @@
 * http://alignedleft.com/tutorials/
 * http://blog.visual.ly/creating-animations-and-transitions-with-d3-js/
 
+### Tools 
+
+http://bl.ocks.org is a visualizer to gist file made by Mike Bostock the creator of d3.js
+* http://bl.ocks.org/mbostock/5699934
+
 
 ### Examples infography 
 
