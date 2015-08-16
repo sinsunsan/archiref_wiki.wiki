@@ -7,6 +7,10 @@
 * http://alignedleft.com/tutorials/
 * http://blog.visual.ly/creating-animations-and-transitions-with-d3-js/
 
+#### Libs 
+
+* Cross filter multi dimensional filtering on huge dataset https://github.com/square/crossfilter
+ 
 ### Tools 
 
 http://bl.ocks.org is a visualizer to gist file made by Mike Bostock the creator of d3.js
