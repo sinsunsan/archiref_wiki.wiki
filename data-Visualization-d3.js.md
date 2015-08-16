@@ -27,3 +27,8 @@
 #### Topology, map mapping 
 
 * http://bost.ocks.org/mike/topology/
+
+
+### Tree map 
+
+* http://bost.ocks.org/mike/treemap/ Zoomable tree map equivalent to circle pack zoomable but with rectangle, the map is split in rectangle which size is relative to their importance
