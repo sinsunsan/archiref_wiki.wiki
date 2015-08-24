@@ -14,24 +14,30 @@ https://www.elastic.co/webinars/demarrez-avec-elasticsearch
 elastic.yml 
 
 * Change the cluster name
+```
 cluster.name
-
+```
 * Change the node name 
+```
 node.name 
-
+```
 * Desactivate the swap 
 
 // uncomment 
+```
 bootstrap.unlockall: true 
-
+```
 * change network.host (for security)
 // use only localhost 
+```
 network.host: 127.0.0.1 
-
+```
 
 ### Launch elastic search 
 
+To launch the process 
+```
 /bin/elasticsearch
-
-Port 9300 // Communication between node
-Port 9200 // Rest api call
+```
+* Port 9300 // Communication between node
+* Port 9200 // Rest api call
