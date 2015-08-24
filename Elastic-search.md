@@ -8,9 +8,10 @@ https://www.elastic.co/webinars/demarrez-avec-elasticsearch
 
 ### Config
 
-elastic.yml 
 
-### To do 
+
+### Customize the configuration file
+elastic.yml 
 
 * Change the cluster name
 cluster.name
@@ -26,3 +27,9 @@ bootstrap.unlockall: true
 * change network.host (for security)
 // use only localhost 
 network.host: 127.0.0.1 
+
+
+### Launch elastic search 
+
+/bin/elasticsearch
+
