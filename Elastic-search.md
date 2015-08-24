@@ -4,6 +4,8 @@
 https://www.elastic.co/webinars/demarrez-avec-elasticsearch
 * The official guide 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/
+* The chapter on how to communicate with the elastic search API
+https://www.elastic.co/guide/en/elasticsearch/guide/current/data-in-data-out.html
 
 ### The elastic search project
 * https://github.com/elastic/elasticsearch
