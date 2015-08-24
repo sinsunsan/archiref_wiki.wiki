@@ -63,6 +63,19 @@ where slucas is the id of a json document containing information about user sluc
 
 /Index/type/id 
 
+
+#### Documents Id
+
+in /World/people/slucas  we have used the id slucas 
+
+If we want to have an auto generated id, we just leabe /World/people/
+It will auto populate the id 
+
+#### Document source
+
+The document source is the plain json document not modified by elastic. 
+It is available in the json object under _source
+
 #### API verbs 
 
 * POST to create a record 
