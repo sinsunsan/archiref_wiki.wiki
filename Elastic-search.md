@@ -2,13 +2,13 @@
 * https://www.elastic.co/
 * Une video en français
 https://www.elastic.co/webinars/demarrez-avec-elasticsearch
+* The official guide 
+https://www.elastic.co/guide/en/elasticsearch/guide/current/
 
 ### The elastic search project
 * https://github.com/elastic/elasticsearch
 
 ### Config
-
-
 
 ### Customize the configuration file
 elastic.yml 
