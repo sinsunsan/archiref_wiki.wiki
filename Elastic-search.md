@@ -56,6 +56,13 @@ Where
 * ?pretty is a parameter to tell to output the json in prettified format
 
 
+### Rest API call structure 
+
+/World/people/slucas 
+where slucas is the id of a json document containing information about user slucas
+
+/Index/type/id 
+
 ### Install marvel pluging
 
 The UI to manage elastic search 
