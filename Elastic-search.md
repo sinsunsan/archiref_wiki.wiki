@@ -43,7 +43,7 @@ To launch the process
 * Port 9200 // Rest api call
 
 
-### Make basic rest api call
+### Make basic rest api calls
 ```
 curl localhost:9200/_cluster/health?pretty
 ```
