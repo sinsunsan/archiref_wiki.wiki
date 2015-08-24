@@ -63,3 +63,4 @@ The UI to manage elastic search
 /bin/plugin install elasticsearch/marvel/latest
 ```
 
+Marvel is a dashboard but also contain a plugin to send request to the api with a graphical ui better that just commmand line.
