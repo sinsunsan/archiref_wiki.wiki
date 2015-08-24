@@ -33,3 +33,5 @@ network.host: 127.0.0.1
 
 /bin/elasticsearch
 
+Port 9300 // Communication between node
+Port 9200 // Rest api call
