@@ -63,6 +63,14 @@ where slucas is the id of a json document containing information about user sluc
 
 /Index/type/id 
 
+#### API verbs 
+
+* POST to create a record 
+* PUT to update a record (passing the full json object)
+* DELETE to delete a record 
+
+
+
 ### Install marvel pluging
 
 The UI to manage elastic search 
