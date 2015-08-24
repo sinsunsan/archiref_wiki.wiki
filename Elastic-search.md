@@ -41,3 +41,14 @@ To launch the process
 ```
 * Port 9300 // Communication between node
 * Port 9200 // Rest api call
+
+
+### Make basic rest api call
+```
+curl localhost:9200/_cluster/health?pretty
+```
+Where 
+ 
+* _cluster is the name of the cluster as defined in the config file
+* health is a special query to get the health (system state) of the cluster.
+* ?pretty is a parameter to tell to output the json in prettified format
