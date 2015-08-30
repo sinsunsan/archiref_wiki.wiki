@@ -1,3 +1,11 @@
+### Chrome extension 
+
+* Rapportive : linkedin... infos right from gmail 
+https://chrome.google.com/webstore/detail/rapportive/hihakjfhbmlmjdnnhegiciffjplmdhin
+* Right inbox : schedule email for later 
+https://chrome.google.com/webstore/detail/right-inbox-for-gmail/mflnemhkomgploogccdmcloekbloobgb
+* sidekick / Track aperture of email...
+https://chrome.google.com/webstore/detail/sidekick-by-hubspot/oiiaigjnkhngdbnoookogelabohpglmd
 ### Monitoring 
 * https://mmonit.com/monit/#mmonit
 * js error tracking https://errorception.com/pricing
