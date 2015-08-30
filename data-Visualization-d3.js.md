@@ -12,7 +12,11 @@
 * List of mike libraries http://bost.ocks.org/mike/
 
 * Cross filter multi dimensional filtering on huge dataset https://github.com/square/crossfilter
- 
+
+### Other librairies than d3.js
+
+* http://www.highcharts.com/demo
+
 ### Tools 
 
 http://bl.ocks.org is a visualizer to gist file made by Mike Bostock the creator of d3.js
