@@ -151,8 +151,9 @@ Screenflow the best screencast software
 
 ### Printing (paris)
 
-* http://www.pixartprinting.fr/
+* http://www.pixartprinting.fr/ / Not very good quality but the cheapest
 * http://www.rollup-corner.com/
+* https://www.ooprint.fr/
 
 ### Business plan
 
