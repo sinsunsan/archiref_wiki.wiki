@@ -4,8 +4,6 @@
 small utilies library for angular
 http://angular-ui.github.io/ui-utils/
 
-
-
 ### Pagination 
 
 * https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
@@ -37,6 +35,10 @@ http://vitalets.github.io/angular-xeditable/#textarea
 * **Ng-tables** 
 Data tables made easy
 http://ng-table.com/#/
+
+* **Angular-material** 
+Implementation of material design with angular
+https://material.angularjs.org
 
 ### Routing 
 
