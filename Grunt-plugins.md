@@ -80,3 +80,7 @@ https://www.npmjs.com/package/grunt-bower-install-simple
 ### Grunt bump 
 Allow to increment package version automatically
 https://github.com/vojtajina/grunt-bump
+
+### Grunt changelog 
+Update a changelog from past commits
+https://github.com/ericmatthys/grunt-changelog
