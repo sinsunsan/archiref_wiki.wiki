@@ -84,3 +84,7 @@ https://github.com/vojtajina/grunt-bump
 ### Grunt changelog 
 Update a changelog from past commits
 https://github.com/ericmatthys/grunt-changelog
+
+### grunt clean 
+Delete file that are no more needed for example, before doing a grunt copy
+https://github.com/ericmatthys/grunt-changelog
