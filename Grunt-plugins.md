@@ -76,3 +76,7 @@ https://github.com/karlgoldstein/grunt-html2js
 ### Grunt bower install 
 Allow to deal with bower package installation with grunt
 https://www.npmjs.com/package/grunt-bower-install-simple
+
+### Grunt bump 
+Allow to increment package version automatically
+https://github.com/vojtajina/grunt-bump
