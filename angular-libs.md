@@ -34,6 +34,10 @@ https://github.com/ncuillery/angular-breadcrumb
 * **Angular x-editable** Inplace editable of fields....
 http://vitalets.github.io/angular-xeditable/#textarea
 
+* **Ng-tables** 
+Data tables made easy
+http://ng-table.com/#/
+
 ### Routing 
 
 * **UI Router** 
