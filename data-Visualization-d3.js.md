@@ -15,7 +15,10 @@
 
 ### Other librairies than d3.js
 
-* http://www.highcharts.com/demo
+* http://www.highcharts.com/demo http://shop.highsoft.com/highcharts.html 
+Good but with a price 
+* http://omnipotent.net/jquery.sparkline/#s-about
+Micro charts 
 
 ### Tools 
 
