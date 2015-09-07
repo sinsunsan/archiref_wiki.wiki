@@ -9,6 +9,11 @@ http://angular-ui.github.io/ui-utils/
 * https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
 * https://github.com/svileng/ng-simplePagination
 
+### Notification 
+
+* https://github.com/jirikavi/AngularJS-Toaster
+Notification non blocante (message at the top of the screen that give you feedback on the users actions) 
+
 ### Ui elements
 
 * **Angular Loading** : directive to show a loader when the data is loading    
