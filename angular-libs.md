@@ -4,10 +4,13 @@
 small utilies library for angular
 http://angular-ui.github.io/ui-utils/
 
+
+
 ### Pagination 
 
 * https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
 * https://github.com/svileng/ng-simplePagination
+
 ### Ui elements
 
 * Angular UI is a collection of hight quality directives for angular https://angular-ui.github.io/
@@ -27,6 +30,9 @@ https://github.com/sebastianha/angular-bootstrap-checkbox
 
 * **Angular bread crumbs** (integrated with ui router logic)
 https://github.com/ncuillery/angular-breadcrumb
+
+* **Angular x-editable** Inplace editable of fields....
+http://vitalets.github.io/angular-xeditable/#textarea
 
 ### Routing 
 
