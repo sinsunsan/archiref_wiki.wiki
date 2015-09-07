@@ -71,3 +71,8 @@ Automatically put dependency instance, from you bower.json
 ### Grunt html2js
 Automatically compile the html template in js templates as angular module
 https://github.com/karlgoldstein/grunt-html2js
+
+
+### Grunt bower install 
+Allow to deal with bower package installation with grunt
+https://www.npmjs.com/package/grunt-bower-install-simple
