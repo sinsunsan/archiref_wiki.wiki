@@ -11,11 +11,7 @@ http://angular-ui.github.io/ui-utils/
 
 ### Ui elements
 
-* Angular UI is a collection of hight quality directives for angular https://angular-ui.github.io/
 
-* **UI Select**   
-Native angular version of select2 lib (don't need select 2 yeah !)
-https://github.com/angular-ui/ui-select
 
 * **Angular Loading** : directive to show a loader when the data is loading    
 https://github.com/urish/angular-spinner    
@@ -23,18 +19,37 @@ The same using excellent http://fgnass.github.io/spin.js/
 Less popular
 https://github.com/darthwade/angular-loading
 
-* **Nice checkbox** 
-https://github.com/sebastianha/angular-bootstrap-checkbox
-
 * **Angular bread crumbs** (integrated with ui router logic)
 https://github.com/ncuillery/angular-breadcrumb
 
-* **Angular x-editable** Inplace editable of fields....
-http://vitalets.github.io/angular-xeditable/#textarea
+
+### UI Tables 
+
+* **angular-data-grid**
+Like a table but more powerful
+http://ui-grid.info/
 
 * **Ng-tables** 
 Data tables made easy
 http://ng-table.com/#/
+
+### UI Forms 
+
+
+
+* **Angular x-editable** Inplace editable of fields....
+http://vitalets.github.io/angular-xeditable/#textarea
+
+* Angular UI is a collection of hight quality directives for angular https://angular-ui.github.io/
+
+* **UI Select**   
+Native angular version of select2 lib (don't need select 2 yeah !)
+https://github.com/angular-ui/ui-select
+
+* **Nice checkbox** 
+https://github.com/sebastianha/angular-bootstrap-checkbox
+
+### Layout 
 
 * **Angular-material** 
 Implementation of material design with angular
