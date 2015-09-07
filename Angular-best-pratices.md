@@ -1,4 +1,6 @@
 ### Best pratices documents 
+
+* https://www.airpair.com/angularjs/posts/top-10-mistakes-angularjs-developers-make
 * https://google-styleguide.googlecode.com/svn/trunk/angularjs-google-style.html#moduledeps    
 Git commit for angular best practice
 * https://github.com/jmcunningham/angularjs-styleguide Complete opiniated angular guide
