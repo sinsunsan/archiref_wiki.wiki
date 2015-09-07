@@ -11,8 +11,6 @@ http://angular-ui.github.io/ui-utils/
 
 ### Ui elements
 
-
-
 * **Angular Loading** : directive to show a loader when the data is loading    
 https://github.com/urish/angular-spinner    
 The same using excellent http://fgnass.github.io/spin.js/
@@ -32,6 +30,9 @@ http://ui-grid.info/
 * **Ng-tables** 
 Data tables made easy
 http://ng-table.com/#/
+
+* **smart-tables**
+http://lorenzofox3.github.io/smart-table-website/
 
 ### UI Forms 
 
