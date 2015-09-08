@@ -3,20 +3,7 @@ All settings are in the package.json
 An exemple is as follow
 ```
 {
-  "name": "reach5 app",
-  "version": "2.0.0",
-  "description": "Front end of reach5 app",
-  "scripts": {
-    "start": "node node_modules/http-server/bin/http-server -o"
-  },
-  "keywords": [
-    "social",
-    "app",
-  ],
-
-  "repository": "https://reach5@bitbucket.org/heyflat/sim-dashboard.hit",
-  "author": "reach5",
-  "dependencies": {},
+  ...
   "devDependencies": {
     "grunt": "^0.4.5",
     "grunt-bower-install-simple": "^0.9.3",
