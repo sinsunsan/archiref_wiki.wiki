@@ -25,6 +25,6 @@ Let's list plugins that can be useful depending of the config
 
 ```
 
-# necessary plugin 
+### necessary plugins
 
-grunt 
+grunt / necessary to launch grunt
