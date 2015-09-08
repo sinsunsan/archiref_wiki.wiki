@@ -1,3 +1,11 @@
+
+### necessary plugins
+
+* **grunt** / necessary to launch grunt
+
+
+### Package.json 
+
 All settings are in the package.json 
 
 An exemple is as follow
@@ -24,7 +32,3 @@ An exemple is as follow
 Let's list plugins that can be useful depending of the config
 
 ```
-
-### necessary plugins
-
-* **grunt** / necessary to launch grunt
