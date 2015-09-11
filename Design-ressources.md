@@ -28,6 +28,7 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 ### Colors 
 
 * http://www.colorhexa.com Lot's of information about every colors 
+* http://brandcolors.net/ Top brands colors 
 
 ### Fonts and typo
 
