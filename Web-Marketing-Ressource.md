@@ -33,5 +33,7 @@ http://www.portent.com/blog/random/5_steps_to_concise_copy.htm
 * List of blogging tools
 https://blog.bufferapp.com/blogging-tools
 
-* Platform to find funny gifs
+### Animated git
+
 http://giphy.com/
+https://github.com/sinsunsan/archiref_wiki
