@@ -4,6 +4,9 @@
 small utilies library for angular
 http://angular-ui.github.io/ui-utils/
 
+* **NgTasty**
+* https://github.com/Zizzamia/ng-tasty
+
 ### Pagination 
 
 * https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
@@ -38,6 +41,8 @@ http://ng-table.com/#/
 
 * **smart-tables**
 http://lorenzofox3.github.io/smart-table-website/
+Ng-table vs smart-table vs ng-grid 
+http://stackoverflow.com/questions/21375073/best-way-to-represent-a-grid-or-table-in-angularjs-with-bootstrap-3
 
 ### UI Forms 
 
