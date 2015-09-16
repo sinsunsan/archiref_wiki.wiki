@@ -38,6 +38,9 @@ http://ui-grid.info/
 * **Ng-tables** 
 Data tables made easy
 http://ng-table.com/#/
+https://github.com/esvit/ng-table
+Ng table have more commits, contributors than smart table
+Per aps it is less flexible, but at more ready to use filter, like, inline editing....
 
 * **smart-tables**
 http://lorenzofox3.github.io/smart-table-website/
