@@ -60,10 +60,12 @@ Recommandation of architecture sites.
 
 ### Opensource achitecture
 
+* https://en.wikipedia.org/wiki/Open-source_architecture
+* http://senseable.mit.edu/osarc/
 * http://www.wikihouse.cc/
 * http://www.openbricks.io
+* http://openstructures.net/
 * http://paperhouses.co
-
 * http://opensourceecology.org/development/ For ecology 
 
 ### Architecture Wiki 
