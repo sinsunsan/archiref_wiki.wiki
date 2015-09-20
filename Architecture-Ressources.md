@@ -67,6 +67,7 @@ Recommandation of architecture sites.
 * http://openstructures.net/
 * http://paperhouses.co
 * http://opensourceecology.org/development/ For ecology 
+* http://www.ted.com/talks/cameron_sinclair_on_open_source_architecture?language=en
 
 ### Architecture Wiki 
 
