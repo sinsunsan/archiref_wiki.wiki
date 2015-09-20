@@ -58,10 +58,15 @@ Recommandation of architecture sites.
 * www.archiproducts.com
 * www.archiexpo.com
 
-### Opensource projects
+### Opensource achitecture
 
 * http://www.wikihouse.cc/
 * http://www.openbricks.io
+* http://paperhouses.co
+
+### Architecture Wiki 
+
+* http://www.designingbuildings.co.uk/
 
 ### Fairs, festivals
 
