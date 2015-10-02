@@ -86,6 +86,11 @@ Enrich ui router with extra features
 * **UI Router breadcrumb** Generate automatically breadcrumb from UI router states
 https://github.com/ncuillery/angular-breadcrumb
 
+### Filters 
+
+* https://github.com/urish/angular-moment
+You can use all moments date handling awesomeness
+
 ### Port of twitter bootstrap 
 
 * **Angular UI**
