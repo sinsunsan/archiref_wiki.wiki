@@ -17,6 +17,10 @@ http://angular-ui.github.io/ui-utils/
 * https://github.com/jirikavi/AngularJS-Toaster
 Notification non blocante (message at the top of the screen that give you feedback on the users actions) 
 
+### Graphics, stats 
+
+* https://github.com/rendro/easy-pie-chart
+
 ### Ui elements
 
 * **Angular Loading** : directive to show a loader when the data is loading    
