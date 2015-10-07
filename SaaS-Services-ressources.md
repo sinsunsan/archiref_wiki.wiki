@@ -85,7 +85,7 @@ https://admin.typeform.com
 * http://bunkrapp.com / Make presentation with sub element from lot's of service
 * https://infogr.am/ / easy infographic and charts 
 * https://www.canva.com/ / Make illustration quickly
-
+* http://www.easel.ly/
 
 ### Phone and communications 
 
