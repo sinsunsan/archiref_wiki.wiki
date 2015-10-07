@@ -37,3 +37,8 @@ https://blog.bufferapp.com/blogging-tools
 
 http://giphy.com/
 https://github.com/sinsunsan/archiref_wiki
+
+
+### Virtual visit for real places
+
+* http://www.inside360.fr/tarifs/
