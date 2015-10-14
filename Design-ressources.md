@@ -5,6 +5,7 @@
 * http://land-book.com/ Landing page gallery
 * http://www.uiparade.com/ UI element inspirations
 * http://creativepool.com/
+* https://designschool.canva.com/
 
 ### Projet showcase 
 
