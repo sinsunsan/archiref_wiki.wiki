@@ -6,6 +6,7 @@ https://chrome.google.com/webstore/detail/rapportive/hihakjfhbmlmjdnnhegiciffjpl
 https://chrome.google.com/webstore/detail/right-inbox-for-gmail/mflnemhkomgploogccdmcloekbloobgb
 * sidekick / Track aperture of email...
 https://chrome.google.com/webstore/detail/sidekick-by-hubspot/oiiaigjnkhngdbnoookogelabohpglmd
+
 ### Monitoring 
 * https://mmonit.com/monit/#mmonit
 * js error tracking https://errorception.com/pricing
@@ -21,12 +22,9 @@ https://chrome.google.com/webstore/detail/sidekick-by-hubspot/oiiaigjnkhngdbnooo
 * https://prismic.io/dashboard/
 * https://beegit.com/
 
-
-
 ### Documentations for developpers
 
 * https://readme.io/
-
 
 ### Forms, surveys 
 
@@ -91,11 +89,9 @@ https://admin.typeform.com
 
 * https://aircall.io/
 
-
 ### Press Relation 
 
 * https://www.hey.press Press lists as a service
-
 
 ***
 
@@ -110,13 +106,14 @@ https://admin.typeform.com
 ### PAAS : Platform as A Service, 
 
 ### Cloud computing 
+
 * https://modulus.io/pricing node.js + mongodb
 * https://mongolab.com Mongodb database 
 
 ### Backend as a service PAAS
+
 * http://www.baasbox.com/features
 * https://www.firebase.com/
-
 
 ### Social media 
 
@@ -139,17 +136,19 @@ https://admin.typeform.com
 * https://zapier.com
 * https://ifttt.com/
 
-
 ***
 
 ## Marketing
-
 
 ### Emailing, newsletter 
 
 * http://mailchimp.com/
 * https://sendgrid.com
 * http://www.aweber.com/
+
+### Scrapping 
+
+* https://emailhunter.co Get email form a domain instantly
 
 ### Twitter 
 
