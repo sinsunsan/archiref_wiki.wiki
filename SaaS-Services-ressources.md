@@ -175,3 +175,7 @@ https://admin.typeform.com
 ### Bug tracking 
 
 * https://usersnap.com/
+
+### File handling 
+
+* http://filepreviews.io/
