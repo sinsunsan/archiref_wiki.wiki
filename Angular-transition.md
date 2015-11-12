@@ -1,0 +1,1 @@
+https://css-tricks.com/animations-the-angular-way/
