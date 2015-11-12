@@ -20,6 +20,14 @@ http://stackoverflow.com/questions/19137504/force-angularjs-to-reload-a-route-al
 ### **Change the display only when the services have returned their data to prevent the flicker effect**   
 http://stackoverflow.com/questions/11972026/delaying-angularjs-route-change-until-model-loaded-to-prevent-flicker?rq=1
 
+* put ng-hide on the element to hide 
+* don't user fonction to deal with hidden state as it takes more time to evaluate at the drawing startup 
+* use simple condition 
+
+ng-cloak is for preventing to see {{var}} not to deal with hide issue 
+
+* another alternative could be to set a timer thanks to the router, but it is the ui-router part of the view that can be handled this way 
+
 ### **Combine different app / module in the same page**   
 http://stackoverflow.com/questions/12860595/how-to-define-two-angular-apps-modules-in-one-page   
 http://www.simplygoodcode.com/2014/04/angularjs-getting-around-ngapp-limitations-with-ngmodule
