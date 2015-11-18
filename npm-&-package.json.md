@@ -6,3 +6,10 @@
 ### npm commands
 
 ```npm list``` List all installed packages and potential errors
+
+
+### Hack 
+
+* go to the node_modules and type npm install manually 
+* npm install --save when a module claim a module depency...
+
