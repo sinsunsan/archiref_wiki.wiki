@@ -8,6 +8,7 @@ http://plugins.mongoosejs.com/
 * https://www.npmjs.com/package/mongoose-unique-validator / unique validator
 * https://github.com/conancat/mongoose-redis-cache / Redis cache 
 * https://github.com/florianholzapfel/express-restify-mongoose / Restify mongoose
+* https://github.com/bnoguchi/mongoose-types / Mongoose 2 new types : email & url 
 
 ### Relation 
 * https://github.com/JamesS237/mongo-relation
