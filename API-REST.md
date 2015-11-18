@@ -2,6 +2,10 @@
 
 * https://github.com/typicode/json-server Simple automatic Json API server
 
+### HTTP code
+
+*http://www.restpatterns.org/HTTP_Status_Codes/409_-_Conflict
+
 ## Docs 
 * http://jsonapi.org/format/
 * http://www.restapitutorial.com/lessons/whatisrest.html
