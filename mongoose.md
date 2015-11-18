@@ -2,6 +2,11 @@
 * Mongoose search plugin 
 http://plugins.mongoosejs.com/
 
+### Mongoose plugins 
+
+* https://www.npmjs.com/package/mongoose-text-search / Text search 
+* https://www.npmjs.com/package/mongoose-unique-validator / unique validator
+
 ### Relation 
 * https://github.com/JamesS237/mongo-relation
 * https://github.com/sabymike/mongoose-relationship
