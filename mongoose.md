@@ -6,6 +6,8 @@ http://plugins.mongoosejs.com/
 
 * https://www.npmjs.com/package/mongoose-text-search / Text search 
 * https://www.npmjs.com/package/mongoose-unique-validator / unique validator
+* https://github.com/conancat/mongoose-redis-cache / Redis cache 
+* https://github.com/florianholzapfel/express-restify-mongoose / Restify mongoose
 
 ### Relation 
 * https://github.com/JamesS237/mongo-relation
