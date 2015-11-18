@@ -1,0 +1,4 @@
+* http://stackoverflow.com/questions/22343224/difference-between-tilde-and-caret-in-package-json
+
+^ update till new 1.x.x
+~ update till newest 1.2.x
