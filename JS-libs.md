@@ -3,6 +3,12 @@
 * **php.js** : Port useful php functions in javascript   
 http://phpjs.org/   
 
+
+### Validation 
+
+* https://www.npmjs.com/package/validator
+* https://github.com/chriso/validator.js
+
 ### Infinite loading
 * **infinity** Airbnb version of the infinite loader
 https://github.com/airbnb/infinity
