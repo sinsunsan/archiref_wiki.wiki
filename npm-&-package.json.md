@@ -3,4 +3,6 @@
 ^ update till new 1.x.x
 ~ update till newest 1.2.x
 
+### npm commands
+
 ```npm list``` List all installed packages and potential errors
