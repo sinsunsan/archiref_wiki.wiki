@@ -7,6 +7,10 @@ http://angular-ui.github.io/ui-utils/
 * **NgTasty**
 * https://github.com/Zizzamia/ng-tasty
 
+### Images 
+
+* https://github.com/joshdmiller/angular-placeholders / Placeholder for text & images
+
 ### Pagination 
 
 * https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
