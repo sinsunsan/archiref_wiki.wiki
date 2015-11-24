@@ -7,6 +7,12 @@ http://angular-ui.github.io/ui-utils/
 * **NgTasty**
 * https://github.com/Zizzamia/ng-tasty
 
+### Drag and drop 
+
+* https://github.com/angular-dragdrop/angular-dragdrop
+* https://github.com/marceljuenemann/angular-drag-and-drop-lists
+* https://github.com/fatlinesofcode/ngDraggable
+
 ### Images 
 
 * https://github.com/joshdmiller/angular-placeholders / Placeholder for text & images
