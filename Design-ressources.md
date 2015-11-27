@@ -39,6 +39,7 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 * https://typekit.com/
 * https://www.google.com/fonts
 * http://www.typegenius.com/ Allow to find the combination between 2 fonts
+* https://www.typewolf.com/open-source-web-fonts / Fonts pairing
 ***
 
 ### Images ressources 
