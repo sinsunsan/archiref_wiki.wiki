@@ -6,6 +6,8 @@
 * http://www.uiparade.com/ UI element inspirations
 * http://creativepool.com/
 * https://designschool.canva.com/
+* http://designspiration.net/
+* https://niice.co/
 
 ### Projet showcase 
 
