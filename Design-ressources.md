@@ -43,7 +43,9 @@ http://www.google.com/design/spec/material-design/introduction.html#introduction
 * https://www.google.com/fonts
 * http://www.typegenius.com/ Allow to find the combination between 2 fonts
 * https://www.typewolf.com/open-source-web-fonts / Fonts pairing
-* http://typecast.com/ preview fonts....
+* http://typecast.com/ preview fonts...
+* https://www.google.com/fonts/specimen/Merriweather#pairings Font pairing by google .... 
+
 ***
 
 ### Images ressources 
