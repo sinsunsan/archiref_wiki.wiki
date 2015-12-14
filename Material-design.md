@@ -1,3 +1,5 @@
 * https://material.angularjs.org/#/layout/grid
 * http://materializecss.com/getting-started.html
 * https://github.com/angular/material
+* http://www.google.com/design/spec/style/icons.html#icons-product-icons
+* http://www.wired.com/insights/2014/12/google-material-design/
