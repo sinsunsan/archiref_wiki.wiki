@@ -89,3 +89,7 @@ http://www.jacklmoore.com/colorbox
 
 ### 3D rendering 
 * https://famo.us/
+
+### Web component, loading 
+* https://github.com/webpack/webpack
+* require.js...
