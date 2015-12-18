@@ -15,6 +15,11 @@
 * https://codyhouse.co / Mostly jquery...
 * http://pixelkit.com/free-ui-kits/modern-touch/index.html Based on boostrap ui /flat design..
 
+### Design theory and tuto 
+
+* http://designforstartup.net
+
+
 ### Projet showcase 
 
 * The resign of google news
