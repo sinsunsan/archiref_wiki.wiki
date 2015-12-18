@@ -150,6 +150,7 @@ http://mgcrea.github.io/angular-strap/##scrollspy
 https://github.com/vasyabigi/angular-slick
 http://kenwheeler.github.io/slick/
 multiple items, infinite loop...
+Nice presentation but a jquery libs
 
 * **Angular caroussel**  
     * http://codepen.io/Fabiano/pen/LACzk
@@ -158,6 +159,14 @@ multiple items, infinite loop...
 
 * **Flex Slider**
 https://github.com/thenikso/angular-flexslider
+http://flexslider.woothemes.com/thumbnail-controlnav.html
+
+Used by woothemes / 
+* thumbnails paginers..
+
+* **Boostrap UI carousel**
+A simple carousel good is simple requirement (not multiples images visible at once...)
+https://angular-ui.github.io/bootstrap/#/carousel
 
 ### Lazy loading / Performance
 
