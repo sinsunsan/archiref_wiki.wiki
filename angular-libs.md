@@ -169,6 +169,9 @@ Lazy load angular modules
 * https://github.com/angular/bower-angular-cookies / The official version to deal with cookie 
 * https://github.com/ivpusic/angular-cookie / An alternate version
 
+### List / ng-repeat
+* https://github.com/kamilkp/angular-vs-repeat Don't load all element but only at scroll !
+
 ### Data and REST ressource
 
 * https://github.com/js-data
