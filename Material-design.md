@@ -11,3 +11,4 @@
 Material design palettes
 * http://mcg.mbitson.com/#/  Custom palette generator
 * http://graphicdesign.stackexchange.com/questions/37520/how-does-one-generate-a-palette-similar-to-the-ones-in-googles-material-design/44635#44635 Discussion about material design color system
+* https://github.com/zavoloklom/material-design-color-palette code generator with a pro version for less with class for all colors to be applied for text and background.
