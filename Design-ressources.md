@@ -12,7 +12,8 @@
 
 ### Code snippet and inspirations 
 
-* https://codyhouse.co
+* https://codyhouse.co / Mostly jquery...
+* http://pixelkit.com/free-ui-kits/modern-touch/index.html Based on boostrap ui /flat design..
 
 ### Projet showcase 
 
