@@ -4,5 +4,9 @@
 * http://www.google.com/design/spec/style/icons.html#icons-product-icons
 * http://www.wired.com/insights/2014/12/google-material-design/
 
+
+### Colors 
+
 * https://www.materialpalette.com/light-blue/pink
 Material design palettes
+* http://mcg.mbitson.com/#/  Custom palette generator
