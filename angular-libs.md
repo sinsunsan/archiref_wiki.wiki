@@ -63,8 +63,6 @@ http://stackoverflow.com/questions/21375073/best-way-to-represent-a-grid-or-tabl
 
 ### UI Forms 
 
-
-
 * **Angular x-editable** Inplace editable of fields....
 http://vitalets.github.io/angular-xeditable/#textarea
 
@@ -147,8 +145,12 @@ http://mgcrea.github.io/angular-strap/##scrollspy
 ### Carrousel
 
 * **Slick carrousel** 
-https://github.com/vasyabigi/angular-slick
+Is the more powerful, responsive...good docs
+The official docs
 http://kenwheeler.github.io/slick/
+
+2 angulars directives
+https://github.com/vasyabigi/angular-slick
 multiple items, infinite loop...
 Nice presentation but a jquery libs
 
