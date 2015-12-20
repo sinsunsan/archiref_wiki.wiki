@@ -67,6 +67,7 @@ http://googlenews.gkvasnikov.com/
 * List of 40 free images site https://medium.com/vantage/these-39-sites-have-amazing-stock-photos-you-can-use-for-free-4ddf3524e1d9
 * http://startupstockphotos.com/ Images of startups
 * http://thestocks.im/ Super photos gratuites
+* https://www.pexels.com/search/architecture%20roof/
 
 ### Icons 
 
