@@ -14,3 +14,7 @@ http://code.tutsplus.com/tutorials/testing-your-javascript-with-jasmine--net-212
 
 * **Helpers**  
  * **beforeEach()** Allow to run common code before each it() block  
+
+
+* Additional matcher
+https://github.com/JamieMason/Jasmine-Matchers
