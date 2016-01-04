@@ -3,6 +3,9 @@
 * **php.js** : Port useful php functions in javascript   
 http://phpjs.org/   
 
+### Compilation 
+
+http://babeljs.io/ / Allow to use cutting edge js feature by compiling / decompiling code
 
 ### Validation 
 
