@@ -12,6 +12,7 @@ http://code.tutsplus.com/tutorials/testing-your-javascript-with-jasmine--net-212
   * **toHaveBeenCalledWith** check the argument used with a function call
   * **toThrow** check if the function throw an error
 
+````
 expect(fn).toThrow(e);
 expect(instance).toBe(instance);
 expect(mixed).toBeDefined();
@@ -25,6 +26,7 @@ expect(array).toContain(member);
 expect(string).toContain(substring);
 expect(mixed).toEqual(mixed);
 expect(mixed).toMatch(pattern);
+````
 
 * **Helpers**  
  * **beforeEach()** Allow to run common code before each it() block  
