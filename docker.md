@@ -11,5 +11,5 @@
 docker file...
 
 * https://www.digitalocean.com/community/tutorials/docker-explained-using-dockerfiles-to-automate-building-of-images
-Example docker file
-* https://github.com/docker-library/httpd/blob/master/2.4/Dockerfile
+* Example docker file For httpd image
+https://github.com/docker-library/httpd/blob/master/2.4/Dockerfile
