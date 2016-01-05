@@ -28,12 +28,15 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 ### Run and build a docker image 
 
 #### First build the container
-``` docker build -t my-apache2 .````
+```docker build -t my-apache2 .````
 * docker command
-* build ask to build the container 
+* build docker command 
 * -t option to give a name : my-apache2
 * . read the content of a docker file in the current directory
 
 #### Then run it 
-
+```docker run --name=apache -i -t my-apache2``` 
+* docker command
+* run docker command 
+* --name=apache option to set the name of the container (the running container,not the saved image)
 * 
