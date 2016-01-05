@@ -32,6 +32,7 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 * docker command
 * build docker command 
 * -t option to give a name : my-apache2
+-t, --tag=                      Repository name (and optionally a tag) for the image
 * . read the content of a docker file in the current directory
 
 #### Then run it 
