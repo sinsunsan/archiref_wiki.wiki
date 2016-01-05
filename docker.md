@@ -5,3 +5,9 @@
 * https://hub.docker.com/_/elasticsearch/
 
 * https://hub.docker.com/r/million12/varnish/
+
+
+### How to use a docker image 
+docker file...
+
+* https://www.digitalocean.com/community/tutorials/docker-explained-using-dockerfiles-to-automate-building-of-images
