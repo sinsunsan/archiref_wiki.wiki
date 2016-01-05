@@ -18,7 +18,8 @@ https://github.com/docker-library/httpd/blob/master/2.4/Dockerfile
 
 #### List active docker containers
 
-```docker ps -l`````
+```docker ps -l```
+
 Output 
 ````
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                                           NAMES
