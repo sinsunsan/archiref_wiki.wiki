@@ -32,6 +32,10 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 
 docker run -t -i ubuntu /bin/bash
 
+#### a container port to the machine port 
+````docker run -d -p 80:80 coreos/apache /usr/sbin/apache2ctl -D FOREGROUND````
+with -p 80:80 we map the docker port to the host machine port
+
 ### Run and build a docker image 
 
 #### First build the container
