@@ -63,7 +63,11 @@ docker login
 
 ### Fix some commons mac installation docker problem 
 
-* https://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide
+* https://docs.docker.com/engine/installation/mac/
+
+### List container open ports
+* docker port 05d3b3c3c685
+80/tcp -> 0.0.0.0:80
 
 ### Run and build a docker image 
 
