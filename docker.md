@@ -75,3 +75,11 @@ docker login
 > docker run + the image name you would like to run + the command to run within the container
 
 >  It's important to note that containers are designed to stop once the command executed within them has exited. For example, if you ran /bin/echo hello world as your command, the container will start, print hello world and then stop:
+
+### Docker files 
+
+* https://docs.docker.com/engine/articles/dockerfile_best-practices/#run
+
+### Image linking 
+
+* https://docs.docker.com/engine/userguide/networking/default_network/dockerlinks/
