@@ -56,6 +56,11 @@ ubuntu              latest              c4bea91afef3        40 hours ago        
 docker login
  docker push [userName]/[imageName]
 ````
+
+### Fix some commons mac installation docker problem 
+
+* https://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide
+
 ### Run and build a docker image 
 
 #### First build the container
