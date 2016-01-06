@@ -43,4 +43,5 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 * docker command
 * run docker command 
 * --name=apache option to set the name of the container (the running container,not the saved image)
-* 
+
+> docker run + the image name you would like to run + the command to run within the container
