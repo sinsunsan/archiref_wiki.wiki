@@ -33,9 +33,23 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 docker run -t -i ubuntu /bin/bash
 
 #### a container port to the machine port 
+
 ````docker run -d -p 80:80 coreos/apache /usr/sbin/apache2ctl -D FOREGROUND````
 with -p 80:80 we map the docker port to the host machine port
 
+#### List all docker images on the local machine 
+````docker images````
+
+It give a display like this
+````
+REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+<none>              <none>              4a8042f24167        5 minutes ago       223.8 MB
+slucas/apache       latest              bd868a91e83b        26 minutes ago      223.8 MB
+<none>              <none>              67b63fb2ba48        33 minutes ago      209.4 MB
+myapache21          latest              3086f6c31b58        20 hours ago        193.5 MB
+myapache2           latest              9eed1ba5f77f        20 hours ago        193.5 MB
+ubuntu              latest              c4bea91afef3        40 hours ago        187.9 MB
+````
 ### Run and build a docker image 
 
 #### First build the container
