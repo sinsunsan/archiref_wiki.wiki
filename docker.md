@@ -28,6 +28,10 @@ Output
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                                           NAMES
 00bb4123c87d        nginx               "nginx -g 'daemon off"   57 minutes ago      Up 57 minutes       0.0.0.0:32769->80/tcp, 0.0.0.0:32768->443/tcp   mysite
 ````
+#### Connect to an ubuntu image 
+
+docker run -t -i ubuntu /bin/bash
+
 ### Run and build a docker image 
 
 #### First build the container
