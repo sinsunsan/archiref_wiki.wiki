@@ -50,6 +50,12 @@ myapache21          latest              3086f6c31b58        20 hours ago        
 myapache2           latest              9eed1ba5f77f        20 hours ago        193.5 MB
 ubuntu              latest              c4bea91afef3        40 hours ago        187.9 MB
 ````
+
+### Push a docker image to the docker hub 
+````
+docker login
+ docker push [userName]/[imageName]
+````
 ### Run and build a docker image 
 
 #### First build the container
