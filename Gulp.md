@@ -1,3 +1,4 @@
 * http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
 
 * https://gist.github.com/mollerse/8450954 Set up a static gulp express server
+* https://scotch.io/tutorials/a-quick-guide-to-using-livereload-with-gulp
