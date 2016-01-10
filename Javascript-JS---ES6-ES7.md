@@ -8,3 +8,11 @@ ECMAScript 6, also known as ECMAScript 2015, is the latest version of the ECMASc
 
 #### Let (instead of var)
 * https://davidwalsh.name/for-and-against-let
+
+
+### Babel 
+
+To convert new code in old js and develop in ES6 now
+
+* https://babeljs.io/docs/setup/#gulp
+* http://jamesknelson.com/the-six-things-you-need-to-know-about-babel-6/
