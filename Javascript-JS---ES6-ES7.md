@@ -3,6 +3,7 @@ ECMAScript 6, also known as ECMAScript 2015, is the latest version of the ECMASc
 
 * https://github.com/lukehoban/es6features
 * http://kangax.github.io/compat-table/es6/
+* https://babeljs.io/docs/learn-es2015 List on ES2015 new features
 
 ### New Features 
 
