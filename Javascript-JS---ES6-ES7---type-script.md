@@ -18,3 +18,8 @@ To convert new code in old js and develop in ES6 now
 
 * https://babeljs.io/docs/setup/#gulp
 * http://jamesknelson.com/the-six-things-you-need-to-know-about-babel-6/
+
+
+### typescript 
+
+* http://www.typescriptlang.org/Tutorial
