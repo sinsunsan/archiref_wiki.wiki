@@ -13,3 +13,7 @@
 * go to the node_modules and type npm install manually 
 * npm install --save when a module claim a module depency...
 
+
+### NPM v3 dependency handling (flattened)
+
+* https://docs.npmjs.com/how-npm-works/npm3
