@@ -1,3 +1,12 @@
+### Automatic code verification 
+
+* http://jshint.com/install/ to fix some errors in code 
+
+* http://jscs.info/contributing to reinforce a consistent code style 
+
+
+### Misc
+
 http://javascript.crockford.com/code.html
 
 Javascript coding standard for Drupal   
