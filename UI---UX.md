@@ -1,4 +1,6 @@
 ### Forms 
+#### Forms validation 
+* http://www.uxmatters.com/mt/archives/2012/09/mobile-inline-form-validation.php
 * http://designmodo.com/ux-form-validation/
 
 
