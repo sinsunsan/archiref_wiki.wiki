@@ -7,6 +7,12 @@ https://www.elastic.co/guide/en/elasticsearch/guide/current/
 * The chapter on how to communicate with the elastic search API
 https://www.elastic.co/guide/en/elasticsearch/guide/current/data-in-data-out.html
 
+
+### Install 
+Unoficial to study ..
+* https://gist.github.com/ondrej-kvasnovsky/9363975
+
+
 ### The elastic search project
 * https://github.com/elastic/elasticsearch
 
