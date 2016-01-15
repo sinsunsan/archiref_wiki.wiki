@@ -7,3 +7,4 @@
 ### General UI principles
 
 * http://www.goodui.org/#13
+* compare design patterns http://ui-patterns.com/patterns/FatFooter/examples
