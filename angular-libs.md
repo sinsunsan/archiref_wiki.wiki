@@ -31,6 +31,10 @@ Notification non blocante (message at the top of the screen that give you feedba
 
 * https://github.com/rendro/easy-pie-chart
 
+### Tour, demo 
+
+* https://github.com/angular-ui/ui-tour
+
 ### Ui elements
 
 * **Angular Loading** : directive to show a loader when the data is loading    
@@ -75,6 +79,9 @@ https://github.com/angular-ui/ui-select
 
 * **Nice checkbox** 
 https://github.com/sebastianha/angular-bootstrap-checkbox
+
+* **ui-mask**
+* https://github.com/angular-ui/ui-mask
 
 ### Layout 
 
@@ -132,6 +139,11 @@ extend angular.element with scroll method.
 Directives, spying.... 
 A must have to scroll
 http://css-tricks.com/examples/SmoothPageScroll/    
+
+
+* **ui-scroll**
+https://github.com/angular-ui/ui-scroll
+destroy dom element of the scroll for perfomance > infinite scrolling
 
 * **Scroll Spy** : Trigger events depending on the user scroll position in the page     
 https://github.com/sxalexander/jquery-scrollspy    
