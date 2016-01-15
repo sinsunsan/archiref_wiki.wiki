@@ -48,6 +48,7 @@ https://github.com/ncuillery/angular-breadcrumb
 * **angular-data-grid**
 Like a table but more powerful
 http://ui-grid.info/
+https://github.com/angular-ui/ui-grid
 
 * **Ng-tables** 
 Data tables made easy
