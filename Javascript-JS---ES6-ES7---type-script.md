@@ -8,9 +8,24 @@ ECMAScript 6, also known as ECMAScript 2015, is the latest version of the ECMASc
 
 ### New Features 
 
-#### Let (instead of var)
+#### Let & const (instead of var)
+
+* Const a constant cannot be changed
+* Let a variable but that don't do hoisting, than is trully block scoped
+
+
+Read more : 
 * https://davidwalsh.name/for-and-against-let
 
+### Arrow function 
+
+
+* A new way more concise to declare function 
+* no function this context (no more that = this)
+...
+
+Read more : 
+* https://strongloop.com/strongblog/an-introduction-to-javascript-es6-arrow-functions/
 
 ### Babel 
 
