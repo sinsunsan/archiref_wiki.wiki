@@ -1,3 +1,10 @@
+### Ressources for designers
+
+* product hunt tools for designers
+https://www.producthunt.com/e/tools-for-designers
+* Agile designers : Collaborative ressources  hub for designers
+http://www.agiledesigners.com/#
+
 ### Code snippet and inspirations 
 
 * https://codyhouse.co / Mostly jquery...
