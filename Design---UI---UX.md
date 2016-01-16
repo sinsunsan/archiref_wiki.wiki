@@ -9,7 +9,7 @@
 * compare design patterns http://ui-patterns.com/patterns/FatFooter/examples
 * patterns for mobile apps http://pttrns.com/
 
-### Sass tools 
+### SaaS tools 
 
 * https://accounts.optimalworkshop.com/ SaaS tools to test UI
 
