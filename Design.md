@@ -45,18 +45,6 @@ http://googlenews.gkvasnikov.com/
 * http://brandcolors.net/ Top brands colors 
 * http://www.creativebloq.com/colour/tools-colour-schemes-12121430
 
-### Fonts and typo
-
-* Modular scale base article and calculator http://modularscale.com/
-* Modular scale visual calculator http://type-scale.com/
-* http://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
-* https://typekit.com/
-* https://www.google.com/fonts
-* http://www.typegenius.com/ Allow to find the combination between 2 fonts
-* https://www.typewolf.com/open-source-web-fonts / Fonts pairing
-* http://typecast.com/ preview fonts...
-* https://www.google.com/fonts/specimen/Merriweather#pairings Font pairing by google .... 
-
 ***
 
 ### Images ressources 
