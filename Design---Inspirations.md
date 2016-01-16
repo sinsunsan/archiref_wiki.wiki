@@ -10,5 +10,5 @@
 * http://fr.adforum.com/creative-work advertisment campains platforms
 
 ### 
-* http://www.verynicesites.com Simple présentation good sites
+* http://www.verynicesites.com Simple présentation good sites / A loot of designer portfolio site
 * http://www.uiparade.com/ UI element inspirations
