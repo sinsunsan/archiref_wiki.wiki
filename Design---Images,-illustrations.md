@@ -2,7 +2,8 @@
 ### Images ressources 
 
 * Neutral screen background http://subtlepatterns.com 
-* Blue vertigo / Catalogu of assets (images, sounds, icons) site http://www.bluevertigo.com.ar/
+* meta search engine of diverse free sources http://thestocks.im/
+* Blue vertigo / Catalogue of assets (images, sounds, icons) but very bad layout site http://www.bluevertigo.com.ar/
 * Pattern Library http://patterntap.com
 * List of 40 free images site https://medium.com/vantage/these-39-sites-have-amazing-stock-photos-you-can-use-for-free-4ddf3524e1d9
 * http://startupstockphotos.com/ Images of startups
