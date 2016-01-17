@@ -17,4 +17,10 @@
 ### UI Theory 
 
 * http://uxrecipe.github.io/?ref=producthunt
+* https://medium.com/@cgallello/low-cost-usability-testing-61b5f8a2a1be#.d04e32rut
+
+### Nieslen 10 heuristic principles
+* https://www.nngroup.com/articles/ten-usability-heuristics/
+* https://medium.com/@cgallello/low-cost-usability-testing-61b5f8a2a1be#.d04e32rut
+Nielsen’s Ten Heuristics
 
