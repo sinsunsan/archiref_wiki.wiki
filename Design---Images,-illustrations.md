@@ -14,3 +14,8 @@
 ### Illustration (vector.....) 
 
 * http://www.freepik.com/index.php?goto=8&page=4&cat=illustrations&type=vectores
+
+
+### Illustrators representatives
+
+* http://costume3pieces.com/fr/
