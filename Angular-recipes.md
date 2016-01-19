@@ -132,3 +132,17 @@ https://www.jonathanfielding.com/combining-promises-angular/
 ### List the content of a angular module 
 
 ```angular.module('moduleNAme')._invokeQueue```
+Ok for constants, values, factories, services. (but not directives)
+````
+function allServices(mod, r) {
+      var inj = angular.element(document).injector().get;
+      if (!r) r = {};
+      angular.forEach(angular.module(mod).requires, function(m) {allServices(m,r)});
+      angular.forEach(angular.module(mod)._invokeQueue, function(a) {
+        try { r[a[2][0]] = inj(a[2][0]); } catch (e) {}
+      });
+      return r;
+    };
+
+    allMyServices = allServices('myApp');
+````
