@@ -128,3 +128,7 @@ http://stackoverflow.com/questions/26351163/how-to-inherit-from-base-controller-
 What if we want to resolve when all promises have been resolved ? 
 
 https://www.jonathanfielding.com/combining-promises-angular/
+
+### List the content of a angular module 
+
+```angular.module('moduleNAme')._invokeQueue```
