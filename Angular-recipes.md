@@ -133,7 +133,7 @@ https://www.jonathanfielding.com/combining-promises-angular/
 
 ```angular.module('moduleNAme')._invokeQueue```
 Ok for constants, values, factories, services. (but not directives)
-````
+```
 function allServices(mod, r) {
       var inj = angular.element(document).injector().get;
       if (!r) r = {};
@@ -145,4 +145,4 @@ function allServices(mod, r) {
     };
 
     allMyServices = allServices('myApp');
-````
+```
