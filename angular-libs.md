@@ -70,29 +70,6 @@ http://lorenzofox3.github.io/smart-table-website/
 Ng-table vs smart-table vs ng-grid 
 http://stackoverflow.com/questions/21375073/best-way-to-represent-a-grid-or-table-in-angularjs-with-bootstrap-3
 
-### UI Forms 
-
-* https://github.com/Textalk/angular-schema-form
-
-* **Angular x-editable** Inplace editable of fields....
-http://vitalets.github.io/angular-xeditable/#textarea
-
-* Angular UI is a collection of hight quality directives for angular https://angular-ui.github.io/
-
-* **UI Select**   
-Native angular version of select2 lib (don't need select 2 yeah !)
-https://github.com/angular-ui/ui-select
-
-* **Nice checkbox** 
-https://github.com/sebastianha/angular-bootstrap-checkbox
-
-* **ui-mask**
-* https://github.com/angular-ui/ui-mask
-
-* **ui-validate**
-https://github.com/angular-ui/ui-validate
-make it easy write validation function more that standard angular one
-* https://htmlpreview.github.io/?https://github.com/angular-ui/ui-validate/master/demo/index.html
 ### Layout 
 
 * **Angular-material** 
@@ -193,33 +170,7 @@ Used by woothemes /
 A simple carousel good is simple requirement (not multiples images visible at once...)
 https://angular-ui.github.io/bootstrap/#/carousel
 
-### Lazy loading / Performance
-
-* https://github.com/ocombe/ocLazyLoad
-Lazy load angular modules
-
-### Cookies, local storage, web sockets 
-
-* https://github.com/angular/bower-angular-cookies / The official version to deal with cookie 
-* https://github.com/ivpusic/angular-cookie / An alternate version
 
 ### List / ng-repeat
 * https://github.com/kamilkp/angular-vs-repeat Don't load all element but only at scroll !
 
-### Data and REST ressource
-
-* https://github.com/js-data
-* https://github.com/js-data/js-data-angular
-* https://github.com/mgonto/restangular
-
-### Data handling 
-* http://www.js-data.io/v1.5.2/docs/dshttpadapter
-* http://angular-data.pseudobry.com/documentation/api/angular-data/DS.async%20methods_loadRelations
-* https://github.com/js-data/js-data-angular
-* https://www.airpair.com/angularjs/workshops/angular-restangular
-
-Discussion about data handling libs for angular
-* Rest angular vs angular data ? 
-http://stackoverflow.com/questions/28330837/comparison-of-restangular-vs-jsdata-formerly-angular-data
-* http://sauceio.com/index.php/2014/07/angularjs-data-models-http-vs-resource-vs-restangular/
-* https://www.airpair.com/angularjs/workshops/angular-restangular
