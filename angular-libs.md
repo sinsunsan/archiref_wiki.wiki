@@ -1,3 +1,7 @@
+### Colletions of libs 
+
+* http://angular-js.in/
+
 ### Utilities
 
 * **Angular UI Util** 
@@ -67,6 +71,8 @@ Ng-table vs smart-table vs ng-grid
 http://stackoverflow.com/questions/21375073/best-way-to-represent-a-grid-or-table-in-angularjs-with-bootstrap-3
 
 ### UI Forms 
+
+* https://github.com/Textalk/angular-schema-form
 
 * **Angular x-editable** Inplace editable of fields....
 http://vitalets.github.io/angular-xeditable/#textarea
