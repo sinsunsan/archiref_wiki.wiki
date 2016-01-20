@@ -1,0 +1,24 @@
+### UI Forms 
+
+* https://github.com/Textalk/angular-schema-form
+
+* **Angular x-editable** Inplace editable of fields....
+http://vitalets.github.io/angular-xeditable/#textarea
+
+* Angular UI is a collection of hight quality directives for angular https://angular-ui.github.io/
+
+* **UI Select**   
+Native angular version of select2 lib (don't need select 2 yeah !)
+https://github.com/angular-ui/ui-select
+
+* **Nice checkbox** 
+https://github.com/sebastianha/angular-bootstrap-checkbox
+
+* **ui-mask**
+* https://github.com/angular-ui/ui-mask
+
+* **ui-validate**
+https://github.com/angular-ui/ui-validate
+make it easy write validation function more that standard angular one
+* https://htmlpreview.github.io/?https://github.com/angular-ui/ui-validate/master/demo/index.html
+
