@@ -5,3 +5,6 @@ http://mbenford.github.io/ngTagsInput/
 Simple connection with elastic search backend
 http://www.elasticui.com/
 
+* **Angu Autocomplete**
+https://github.com/darylrowland/angucomplete
+
