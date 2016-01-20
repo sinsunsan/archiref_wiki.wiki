@@ -12,3 +12,8 @@
 ### Must have plugins 
 
 * https://www.npmjs.com/package/lazypipe
+
+
+### Gulp + ES6
+
+* http://macr.ae/article/gulp-and-babel.html
