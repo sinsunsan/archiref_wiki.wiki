@@ -26,6 +26,9 @@ Used by woothemes /
 A simple carousel good is simple requirement (not multiples images visible at once...)
 https://angular-ui.github.io/bootstrap/#/carousel
 
+### Images slideshow, fullscreen gallery 
+
+* http://demo.jankuri.com/ngGallery/
 
 ### Images loading 
 
