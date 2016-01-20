@@ -26,10 +26,14 @@ http://getbootstrap.com/javascript/#scrollspy
 
 * **affix** Allow to fix a horizontal menu when we scroll to the top of the page, this menu is geenrally situated lower than the top at page load     
 http://mgcrea.github.io/angular-strap/##affix
+
 * **scrollspy** Allow to set active the current menu item in a scroll based navigation     
 http://mgcrea.github.io/angular-strap/##scrollspy
 
+### Pagination 
 
+* https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination / EAsier and more powerful
+* https://github.com/svileng/ng-simplePagination
 
 ### List / ng-repeat
 * https://github.com/kamilkp/angular-vs-repeat Don't load all element but only at scroll !
