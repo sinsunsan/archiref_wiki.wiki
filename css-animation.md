@@ -1,7 +1,9 @@
-###
- Animation tools ! 
+### Animation css libs 
+ Animation tools ! * https://codegeekz.com/15-best-css3-animation-tools-for-developers/
 
-https://codegeekz.com/15-best-css3-animation-tools-for-developers/
+
+* http://www.justinaguilar.com/animations/index.html#download
+* https://github.com/miniMAC/magic
 
 ### Articles 
 * http://alistapart.com/article/ui-animation-and-ux-a-not-so-secret-friendship
