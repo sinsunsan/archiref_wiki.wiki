@@ -4,6 +4,7 @@
 
 * http://www.justinaguilar.com/animations/index.html#download
 * https://github.com/miniMAC/magic
+* https://github.com/daneden/animate.css The more popular ! 20 000 stars +++
 
 ### Articles 
 * http://alistapart.com/article/ui-animation-and-ux-a-not-so-secret-friendship
