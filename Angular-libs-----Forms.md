@@ -1,8 +1,14 @@
-### UI Forms 
+### Form generation and validations
 
 * **Angular Schema forms** 
 https://github.com/Textalk/angular-schema-form
 Forms definable with a simple json object !
+
+* **Angular auto validate**
+https://github.com/jonsamwell/angular-auto-validate
+
+
+### Form elements
 
 * **Angular x-editable** Inplace editable of fields....
 http://vitalets.github.io/angular-xeditable/#textarea
