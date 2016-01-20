@@ -26,3 +26,8 @@ Used by woothemes /
 A simple carousel good is simple requirement (not multiples images visible at once...)
 https://angular-ui.github.io/bootstrap/#/carousel
 
+
+### Images loading 
+
+* **ng-lazy-image**
+https://github.com/afklm/ng-lazy-image
