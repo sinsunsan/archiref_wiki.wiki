@@ -20,3 +20,6 @@ http://stackoverflow.com/questions/21375073/best-way-to-represent-a-grid-or-tabl
 
 * **ag-grid**
 http://www.ag-grid.com/example.php
+
+* **Object Table**
+https://github.com/ekokotov/object-table/
