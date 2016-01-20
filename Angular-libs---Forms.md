@@ -1,6 +1,8 @@
 ### UI Forms 
 
-* https://github.com/Textalk/angular-schema-form
+* **Angular Schema forms** 
+https://github.com/Textalk/angular-schema-form
+Forms definable with a simple json object !
 
 * **Angular x-editable** Inplace editable of fields....
 http://vitalets.github.io/angular-xeditable/#textarea
