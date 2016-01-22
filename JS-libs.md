@@ -96,3 +96,9 @@ http://www.jacklmoore.com/colorbox
 ### Web component, loading 
 * https://github.com/webpack/webpack
 * require.js...
+
+### Typing 
+
+* http://flowtype.org/
+* http://betterjs.org/docs/betterjs-function.html
+* http://www.typescriptlang.org/
