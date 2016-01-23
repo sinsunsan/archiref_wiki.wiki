@@ -28,7 +28,10 @@ https://angular-ui.github.io/bootstrap/#/carousel
 
 ### Images slideshow, fullscreen gallery 
 
-* http://demo.jankuri.com/ngGallery/
+* Ng Gallery 
+http://demo.jankuri.com/ngGallery/
+* Angular Cycle Gallery
+http://angular-cycle-gallery.rademade.com/animation_example
 
 ### Images loading 
 
