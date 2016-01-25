@@ -23,3 +23,6 @@ http://www.ag-grid.com/example.php
 
 * **Object Table**
 https://github.com/ekokotov/object-table/
+
+* **js spreadsheets** COmparision of grid libs 
+http://jspreadsheets.com/
