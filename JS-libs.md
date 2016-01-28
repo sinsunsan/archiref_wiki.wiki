@@ -54,6 +54,9 @@ https://github.com/angular-ui/ui-select2
 moment('Thu Jul 24 2014 10:43:30 GMT+0200 (CEST)').format('YYYY-MM-DD');
 ````
 "2014-07-24"
+* **moment range** Moment pluging to handle date range 
+https://github.com/gf3/moment-range
+Allow for example to calculate if 2 range interesct....
 
 #### boilerplate
 
