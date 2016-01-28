@@ -1,4 +1,12 @@
+### Changing the locale
+
+http://momentjs.com/docs/#/i18n/
+    * change display language 
+    * Change national convention (first day of week for example)
+
 ### Recipes 
+
+
 
 http://momentjs.com/docs/#/get-set/day/
 Monday is 1 Sunday is 6 
