@@ -8,7 +8,8 @@
 * http://karma-runner.github.io
 * http://angular.github.io/protractor
 
-### Test framework : the language of the test 
+### Test framework : Assertion library 
+* https://www.npmjs.com/package/should
 * http://chaijs.com/
 * http://mochajs.org/
 * http://jasmine.github.io/
