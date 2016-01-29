@@ -2,6 +2,7 @@
 *  https://github.com/johnpapa/angular-styleguide
 
 ### Best pratices documents 
+* https://github.com/mgechev/angularjs-style-guide/blob/master/README-fr-fr.md
 * https://github.com/trochette/Angular-Design-Patterns-Best-Practices
 * https://www.airpair.com/angularjs/posts/top-10-mistakes-angularjs-developers-make
 * https://google-styleguide.googlecode.com/svn/trunk/angularjs-google-style.html#moduledeps    
