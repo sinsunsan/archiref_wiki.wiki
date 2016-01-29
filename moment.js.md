@@ -26,7 +26,12 @@ $scope.moment('2016-02-29').day(-6).toString();
 
 * Date > Week number 
 Exact conversion 
-
+````
+$scope.moment().week();
+5
+````
+Exemple the 29 january
+ 
 * Week > Date 
 Take the current date and convert it to its equivalent in a give week of the year
 ````
