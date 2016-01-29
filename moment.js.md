@@ -15,8 +15,11 @@ Previous week monday is -6
 ....
 * The previous monday from the 29/02/2016
 ````
-$scope.moment('2016-02-29').day(1).toString(); 
+$scope.moment().day(1).toString(); 
+"Mon Jan 25 2016 11:17:29 GMT+0100"
 ````
+We were the friday 29 at 11:17:29, so moment took the monday at the same time
+
 * The monday one week before
 ````
 $scope.moment('2016-02-29').day(-6).toString(); 
