@@ -1,9 +1,9 @@
-# Open source institution 
+## Open source institution 
 
 * http://opensource.org/licenses/alphabetical
 
 
-# Open source creative content 
+## Open source creative content 
 
 ### Architecture 
 
