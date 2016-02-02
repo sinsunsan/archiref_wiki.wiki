@@ -28,7 +28,7 @@ https://github.com/angular-ui/ui-mask
 
 ### Form validation 
 
-* ng-message (angular built in)
+* **ng-message** (angular built in)
 https://scotch.io/tutorials/angularjs-form-validation-with-ngmessages
 
 * **Angular auto validate**
