@@ -37,3 +37,7 @@ http://angular-cycle-gallery.rademade.com/animation_example
 
 * **ng-lazy-image**
 https://github.com/afklm/ng-lazy-image
+* **angular-lazy-image**
+https://github.com/Pentiado/angular-lazy-img
+* **angular-img-fallback**
+https://github.com/dcohenb/angular-img-fallback
