@@ -2,6 +2,8 @@
 * **Angular formly** Form framework for angular 
 http://angular-formly.com/#/
 
+* GUI generator for angular formly :) http://mackentoch.github.io/easyFormGenerator/
+
 * **Angular Schema forms** 
 https://github.com/Textalk/angular-schema-form
 Forms definable with a simple json object !
