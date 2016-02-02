@@ -1,16 +1,12 @@
 ### Form generation and validations
-* **Angular formly** Form framework for angular 
+* **Angular formly** Form framework for angular/ Build a form form a json definition 
 http://angular-formly.com/#/
-
-* GUI generator for angular formly :) http://mackentoch.github.io/easyFormGenerator/
+GUI generator for angular formly :) http://mackentoch.github.io/easyFormGenerator/
 
 * **Angular Schema forms** 
 https://github.com/Textalk/angular-schema-form
 Forms definable with a simple json object !
-
-* **Angular auto validate**
-https://github.com/jonsamwell/angular-auto-validate
-
+May be simpler that angular formly ? 
 
 ### Form elements
 
@@ -27,16 +23,28 @@ https://github.com/angular-ui/ui-select
 https://github.com/sebastianha/angular-bootstrap-checkbox
 
 * **ui-mask**
-* https://github.com/angular-ui/ui-mask
+https://github.com/angular-ui/ui-mask
+
+
+### Form validation 
+
+* ng-message (angular built in)
+https://scotch.io/tutorials/angularjs-form-validation-with-ngmessages
+
+* **Angular auto validate**
+https://github.com/jonsamwell/angular-auto-validate
+
 
 * **ui-validate**
 https://github.com/angular-ui/ui-validate
 make it easy write validation function more that standard angular one
-* https://htmlpreview.github.io/?https://github.com/angular-ui/ui-validate/master/demo/index.html
-
-
-### Confirmation 
+Without this libs, it is necessary to write a custom directive. 
+No more useful with it
+https://htmlpreview.github.io/?https://github.com/angular-ui/ui-validate/master/demo/index.html
 
 * **angular confirm**
 use the angular ui modal to do a confirmation system   
 https://github.com/Schlogen/angular-confirm
+
+
+
