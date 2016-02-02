@@ -30,3 +30,9 @@ https://github.com/angular-ui/ui-validate
 make it easy write validation function more that standard angular one
 * https://htmlpreview.github.io/?https://github.com/angular-ui/ui-validate/master/demo/index.html
 
+
+### Confirmation 
+
+* **angular confirm**
+use the angular ui modal to do a confirmation system   
+https://github.com/Schlogen/angular-confirm
