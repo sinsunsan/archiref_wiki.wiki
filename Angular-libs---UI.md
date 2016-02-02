@@ -6,8 +6,10 @@
 https://github.com/Foxandxss/angular-toastr
 
 * ng-notify 
+ https://github.com/matowens/ng-notify
+Well designed simple notification system (intermediary between sweet alert and angular toastr
 
-* Comparison of notifiction library 
+* Comparison of notification library 
 http://techslides.com/50-plugins-for-alerts-and-notifications
 
 * **ng-sweet-alert**
