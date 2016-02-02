@@ -1,4 +1,6 @@
 ### Form generation and validations
+* **Angular formly** Form framework for angular 
+http://angular-formly.com/#/
 
 * **Angular Schema forms** 
 https://github.com/Textalk/angular-schema-form
