@@ -15,3 +15,5 @@ http://wix.github.io/angular-tree-control
 
 * **Angular tree view**  Explorer like, good doc 300 star     
 https://github.com/eu81273/angular.treeview
+
+* **angular-bootstrap-nav-tree** Nice doc, good bootstrap integration seems simple to use https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
