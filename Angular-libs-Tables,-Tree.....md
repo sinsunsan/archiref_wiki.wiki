@@ -1,5 +1,6 @@
 
-### UI Tables 
+### Tables : 
+Tabular representation of datas, generally using table, td... html elements
 
 * **angular-data-grid**
 Like a table but more powerful
@@ -29,5 +30,6 @@ http://jspreadsheets.com/
 
 
 ### Trees
+Hierarchical, tree like representation of datas
 
 * https://github.com/angular-ui-tree/angular-ui-tree
