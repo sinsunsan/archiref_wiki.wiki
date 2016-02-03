@@ -5,6 +5,8 @@ Hierarchical, tree like representation of datas
 * **Angular ui-tree** Good design drag and drop ux, more popular tree libs    
 https://github.com/angular-ui-tree/angular-ui-tree
 
+### Tables + tree 
+* **angular tree grid**   https://github.com/khan4019/tree-grid-directive
 * **Angular tree dnd** Powerful tree with tables, list, drag and drop...        
 https://github.com/thienhung1989/angular-tree-dnd
 
