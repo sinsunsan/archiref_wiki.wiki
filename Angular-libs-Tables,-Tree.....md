@@ -32,4 +32,6 @@ http://jspreadsheets.com/
 ### Trees
 Hierarchical, tree like representation of datas
 
-* https://github.com/angular-ui-tree/angular-ui-tree
+* **Angular ui-tree** https://github.com/angular-ui-tree/angular-ui-tree
+* **Angular tree dnd** Powerful tree with tables, list, drag and drop... 
+https://github.com/thienhung1989/angular-tree-dnd
