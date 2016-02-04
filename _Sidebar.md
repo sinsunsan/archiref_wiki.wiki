@@ -1,23 +1,2 @@
-### Global
-* [[WEB-TOOLS-AND-RESSOURCES]]
-* [[SaaS Services ressources]]
-
-### Libs 
-
-* [[Angular Libs]]
-* [[js libs]]
-
-### Backend and admin sys
-
-* [[Admin sys ressources]]
-* [[API ressources]]
-
-### Front and design 
-
-* [[front end development ressources]]
-* [[Design ressources]]
-
-### Marketing and editors
-
-* [[SEO ressources]]
-* [Web-Marketing-Ressource]
+WIKI by Sébastien Lucas
+CEO & Funder or [Bricks](http://www.openbricks.io)
