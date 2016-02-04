@@ -7,6 +7,10 @@ https://github.com/angular-ui-tree/angular-ui-tree
 
 ### Tables + tree 
 * **angular tree grid**   https://github.com/khan4019/tree-grid-directive
+Don't have the drag & drop like Angular tree dnd, but it seem that it is easier to setup. 
+The column are auto set with object key name, which is great to quickly have a result. 
+It is possible to define custom templates for cells, in a optional directive attributes.
+
 * **Angular tree dnd** Powerful tree with tables, list, drag and drop...        
 https://github.com/thienhung1989/angular-tree-dnd
 
