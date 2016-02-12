@@ -6,6 +6,8 @@
 * https://github.com/miniMAC/magic
 * https://github.com/daneden/animate.css The more popular ! 20 000 stars +++
 * http://ianlunn.github.io/Hover/
+* http://daneden.github.io/animate.css
+* https://github.com/sinsunsan/archiref_wiki/wiki/_new
 
 ### Articles 
 * http://alistapart.com/article/ui-animation-and-ux-a-not-so-secret-friendship
@@ -16,3 +18,4 @@
 
 * A square to a circle
 http://codepen.io/bdsimmons/pen/vORxPZ
+* 
