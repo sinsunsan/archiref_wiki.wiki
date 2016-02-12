@@ -4,8 +4,7 @@
 
 * http://www.justinaguilar.com/animations/index.html#download
 * https://github.com/miniMAC/magic
-* Popular / Good to entering, modal....
-https://github.com/daneden/animate.css 
+* https://github.com/daneden/animate.css Popular / Good to entering, modal....
 * http://ianlunn.github.io/Hover/
 Simple on hover animation
 * https://github.com/h5bp/Effeckt.css
