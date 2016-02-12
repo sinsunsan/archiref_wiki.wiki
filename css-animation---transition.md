@@ -4,10 +4,12 @@
 
 * http://www.justinaguilar.com/animations/index.html#download
 * https://github.com/miniMAC/magic
-* https://github.com/daneden/animate.css The more popular ! 20 000 stars +++
+* Popular / Good to entering, modal....
+https://github.com/daneden/animate.css 
 * http://ianlunn.github.io/Hover/
-* http://daneden.github.io/animate.css
-* https://github.com/sinsunsan/archiref_wiki/wiki/_new
+Simple on hover animation
+* https://github.com/h5bp/Effeckt.css
+Huge library of effect 
 
 ### Articles 
 * http://alistapart.com/article/ui-animation-and-ux-a-not-so-secret-friendship
