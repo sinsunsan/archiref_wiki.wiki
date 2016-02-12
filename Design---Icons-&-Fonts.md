@@ -22,6 +22,9 @@
 * Huge database of icon fonts http://www.flaticon.com 
 * Files icons https://github.com/teambox/Free-file-icons/tree/master/512px
 * http://press.codes/downloads/elusive-icons-webfont/
+* http://iconmonstr.com/
+* http://glyph.smarticons.co/
+
 
 ### Fonts howto
 
