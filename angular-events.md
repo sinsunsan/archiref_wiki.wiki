@@ -5,6 +5,8 @@ http://stackoverflow.com/questions/14502006/scope-emit-and-on-angularjs
 
 ### Tuto 
 * http://toddmotto.com/all-about-angulars-emit-broadcast-on-publish-subscribing/
+* special case controller > directive with broadcast
+http://jsfiddle.net/smaye81/q2hbnL5b/6/
 
 ### $emit vs $broadcast 
 
