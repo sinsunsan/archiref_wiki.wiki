@@ -12,3 +12,8 @@ http://jsfiddle.net/smaye81/q2hbnL5b/6/
 
 * http://stackoverflow.com/questions/11252780/whats-the-correct-way-to-communicate-between-controllers-in-angularjs/19498009#19498009
 * http://jsperf.com/rootscope-emit-vs-rootscope-broadcast
+
+### $rootScope.$emit / $rootScope.$on 
+
+Best method for http://stackoverflow.com/questions/11252780/whats-the-correct-way-to-communicate-between-controllers-in-angularjs/19498009#19498009
+because no event bubbling, but necessity to un register when the scope is destroyed to prevent creating memory leaks
