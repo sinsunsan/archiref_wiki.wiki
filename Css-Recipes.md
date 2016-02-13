@@ -77,3 +77,7 @@ http://codepen.io/sinsunsan/pen/YPXyaV
 ### Viewport height 
 
 * https://web-design-weekly.com/2014/11/18/viewport-units-vw-vh-vmin-vmax/
+
+### Fluid image 
+
+* http://thenewcode.com/586/CSS-Fluid-Image-Techniques-for-Responsive-Site-Design
