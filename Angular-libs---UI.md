@@ -16,3 +16,8 @@ http://techslides.com/50-plugins-for-alerts-and-notifications
 More punchy that toastr good for validation 
 Or full screen notification
 http://oitozero.github.io/ngSweetAlert/#/home
+
+
+### Keyboard events 
+
+* https://github.com/chieffancypants/angular-hotkeys#angular-hotkeys-
