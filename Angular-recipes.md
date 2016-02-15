@@ -150,3 +150,7 @@ function allServices(mod, r) {
 
     allMyServices = allServices('myApp');
 ````
+
+### Focus give the focus to a field
+
+* http://stackoverflow.com/questions/25596399/set-element-focus-in-angular-way
