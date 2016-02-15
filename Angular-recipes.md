@@ -154,3 +154,4 @@ function allServices(mod, r) {
 ### Focus give the focus to a field
 
 * http://stackoverflow.com/questions/25596399/set-element-focus-in-angular-way
+* https://github.com/angular-ui/ui-select/issues/100
