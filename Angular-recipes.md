@@ -155,3 +155,4 @@ function allServices(mod, r) {
 
 * http://stackoverflow.com/questions/25596399/set-element-focus-in-angular-way
 * https://github.com/angular-ui/ui-select/issues/100
+* https://www.emberex.com/programmatically-setting-focus-angularjs-way/
