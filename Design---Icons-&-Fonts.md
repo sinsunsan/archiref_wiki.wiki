@@ -10,6 +10,7 @@
 * https://www.iconfinder.com/
 * http://fortawesome.github.io/Font-Awesome
 * https://github.com/thesabbir/simple-line-icons/blob/master/README.md
+* Material design icons https://design.google.com/icons/
 
 ### Specialized fonts library
 
