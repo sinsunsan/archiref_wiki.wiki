@@ -2,8 +2,12 @@
 * https://github.com/node-inspector/node-inspector
 Allow to have a in browser debugger;
 start node inspector with a custom port 
+
 ```node-inspector  --web-port=8181 server.js``` 
+
 When we type this command it display 
+
 ```http://127.0.0.1:8181/?ws=127.0.0.1:8181&port=5858````
+
 Just type this url in a tab of your browser and wait a long time as node inspector need to load all used files including node_modules directory, it can take 10 minutes...
 
