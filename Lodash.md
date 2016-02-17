@@ -14,7 +14,7 @@ contrary to _.find, that return the first element and return only one element
 
 2 equivalent methods > Chaining is much more easy to read and edit 
 
-````
+```` js
 // Wrapper version 
 
 _.each(data.teams, function(team) {
