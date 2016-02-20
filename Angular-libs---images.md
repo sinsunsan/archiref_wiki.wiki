@@ -35,9 +35,15 @@ http://angular-cycle-gallery.rademade.com/animation_example
 
 ### Images loading 
 
-* **ng-lazy-image**
+#### Lazy image loading 
+
+Set up a div before the image is loaded and charge image when available and if needed (visible from the scroll)
+
+* **ng-lazy-image** The more popular 240 stars and complex (600 lines...)
 https://github.com/afklm/ng-lazy-image
-* **angular-lazy-image**
+
+* **angular-lazy-image** Less popular 66 stars but light weight 200 lines
 https://github.com/Pentiado/angular-lazy-img
+
 * **angular-img-fallback** // Allow to set 2 url, an url of the true image, and a fallback url of a placeholder in case of not reaching to load.
 https://github.com/dcohenb/angular-img-fallback
