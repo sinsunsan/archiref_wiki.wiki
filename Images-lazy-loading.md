@@ -7,3 +7,7 @@
 ### How 
 
 By not setting the src attributes of img tag, but settings it dynamically with js 
+
+Libs 
+
+* https://github.com/sinsunsan/archiref_wiki/wiki/Angular-libs---images
