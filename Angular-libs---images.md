@@ -33,6 +33,16 @@ http://demo.jankuri.com/ngGallery/
 * Angular Cycle Gallery
 http://angular-cycle-gallery.rademade.com/animation_example
 
+## Parallax 
+
+* https://github.com/oblador/angular-parallax more popular but no commit since 2014
+
+* https://github.com/brettdonohoo/angular-parallax/commits/master
+
+* https://github.com/allenRoyston/ng-parallax less popular but recent commits, simple implementation, inspiring demo 
+
+* https://github.com/marcorei/angular-responsive-parallax use picture fill to serve different images different resolution 
+
 ### Images loading 
 
 #### Lazy image loading 
