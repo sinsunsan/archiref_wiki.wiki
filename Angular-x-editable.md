@@ -26,3 +26,7 @@ testEform1.$hide()
 
 ### Ng-repeated test 
 http://jsfiddle.net/slucas/p5kru1dy/
+
+Good solution given by library author 
+http://jsfiddle.net/NfPcH/22/
+https://github.com/vitalets/angular-xeditable/issues/19
