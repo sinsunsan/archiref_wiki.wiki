@@ -1,12 +1,12 @@
-* saving function, submit on blur, no buttons....
+### saving function, submit on blur, no buttons....
 
 http://jsfiddle.net/slucas/gfpLLrns/
 
-* What is pratically a blur event ? 
+### What is pratically a blur event ? 
 
 http://jsfiddle.net/slucas/unackt5j/
 
-* Trigger input manually
+### Trigger input manually
 
 http://jsfiddle.net/NfPcH/27/
 
@@ -23,3 +23,6 @@ testEform1.$show()
 or 
 testEform1.$hide()
 
+
+### Ng-repeated test 
+http://jsfiddle.net/slucas/p5kru1dy/
