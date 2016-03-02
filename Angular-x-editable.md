@@ -1,0 +1,3 @@
+* saving function, submit on blur, no buttons....
+
+http://jsfiddle.net/slucas/gfpLLrns/
