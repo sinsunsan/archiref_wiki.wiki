@@ -1,4 +1,5 @@
 ### Elastic search  doc
+* http://www.elasticsearchtutorial.com/elasticsearch-in-5-minutes.html
 * https://www.elastic.co/
 * Une video en français
 https://www.elastic.co/webinars/demarrez-avec-elasticsearch
