@@ -57,3 +57,5 @@ https://github.com/Pentiado/angular-lazy-img
 
 * **angular-img-fallback** // Allow to set 2 url, an url of the true image, and a fallback url of a placeholder in case of not reaching to load.
 https://github.com/dcohenb/angular-img-fallback
+
+* http://dinbror.dk/blog/blazy/
