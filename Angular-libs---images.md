@@ -59,3 +59,6 @@ https://github.com/Pentiado/angular-lazy-img
 https://github.com/dcohenb/angular-img-fallback
 
 * http://dinbror.dk/blog/blazy/
+
+* Vanilla js responsive loader
+https://github.com/aFarkas/lazysizes
