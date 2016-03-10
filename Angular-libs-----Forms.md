@@ -47,4 +47,6 @@ use the angular ui modal to do a confirmation system
 https://github.com/Schlogen/angular-confirm
 
 
+### Forms utilities 
+* **Angular autoselect** https://github.com/boneskull/angular-autoselect
 
