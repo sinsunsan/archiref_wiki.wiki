@@ -12,6 +12,7 @@ https://chrome.google.com/webstore/detail/sidekick-by-hubspot/oiiaigjnkhngdbnooo
 * js error tracking https://errorception.com/pricing
 * https://trackjs.com
 * https://www.datadoghq.com/pricing/
+* https://www.honeybadger.io/ integrated with $log angular service in https://github.com/Gargol/ng-honeybadger-logger
 
 ### Scheduling events
 
