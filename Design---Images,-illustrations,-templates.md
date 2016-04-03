@@ -20,6 +20,8 @@
 
 * http://costume3pieces.com/fr/
 
-### Design templates
+### InDesign templates
 
 * http://stockindesign.com/
+* http://www.makeuseof.com/tag/free-indesign-templates/
+* http://www.blurb.com/templates Design for portfolio, magazine....
