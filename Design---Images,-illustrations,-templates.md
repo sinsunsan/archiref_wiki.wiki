@@ -19,3 +19,7 @@
 ### Illustrators representatives
 
 * http://costume3pieces.com/fr/
+
+### Design templates
+
+* http://stockindesign.com/
