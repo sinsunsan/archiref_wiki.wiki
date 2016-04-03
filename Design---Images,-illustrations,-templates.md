@@ -25,3 +25,6 @@
 * http://stockindesign.com/
 * http://www.makeuseof.com/tag/free-indesign-templates/
 * http://www.blurb.com/templates Design for portfolio, magazine....
+
+### Market place for indesign templates
+* https://creativemarket.com
