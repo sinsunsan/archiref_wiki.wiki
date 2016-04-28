@@ -62,3 +62,8 @@ https://github.com/dcohenb/angular-img-fallback
 
 * Vanilla js responsive loader
 https://github.com/aFarkas/lazysizes
+
+
+#### Full screen 
+
+* https://github.com/fabiobiondi/angular-fullscreen
