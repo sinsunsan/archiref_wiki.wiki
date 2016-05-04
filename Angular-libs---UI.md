@@ -17,6 +17,9 @@ More punchy that toastr good for validation
 Or full screen notification
 http://oitozero.github.io/ngSweetAlert/#/home
 
+Angular version 
+http://leftstick.github.io/angular-sweetalert/
+
 
 ### Keyboard events 
 
