@@ -20,6 +20,7 @@ http://oitozero.github.io/ngSweetAlert/#/home
 Angular version 
 http://leftstick.github.io/angular-sweetalert/
 
+* https://github.com/padsbanger/angular-backtop Simple directive to make a back to top on hover button
 
 ### Keyboard events 
 
