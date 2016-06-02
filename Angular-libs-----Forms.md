@@ -25,6 +25,8 @@ https://github.com/sebastianha/angular-bootstrap-checkbox
 * **ui-mask**
 https://github.com/angular-ui/ui-mask
 
+* **Dynamic number** (directive for number)
+https://github.com/uhlryk/angular-dynamic-number
 
 ### Form validation 
 
