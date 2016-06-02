@@ -2,6 +2,9 @@
 * Connection with the backend in ES
 http://www.elasticui.com/
 
+* lrInfiniteScroll
+light weight version
+
 ### Scroll & parallax
 
 * **Angular Parallax**
