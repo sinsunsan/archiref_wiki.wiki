@@ -2,8 +2,11 @@
 * Connection with the backend in ES
 http://www.elasticui.com/
 
+### Other infinite scroll
+
 * lrInfiniteScroll
 light weight version
+https://github.com/lorenzofox3/lrInfiniteScroll
 
 * Material design version 
 https://material.angularjs.org/latest/demo/virtualRepeat
