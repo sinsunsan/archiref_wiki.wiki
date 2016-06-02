@@ -5,6 +5,9 @@ http://www.elasticui.com/
 * lrInfiniteScroll
 light weight version
 
+* Material design version 
+https://material.angularjs.org/latest/demo/virtualRepeat
+
 ### Scroll & parallax
 
 * **Angular Parallax**
