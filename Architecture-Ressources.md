@@ -39,6 +39,7 @@ Recommandation of architecture sites.
 ### Architecture competitions 
 
 * https://www.cocontest.com/#!en/home
+* http://competitions.archi/
 
 ### Architects profesionnals association 
 
