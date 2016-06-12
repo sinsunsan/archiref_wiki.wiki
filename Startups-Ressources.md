@@ -188,6 +188,7 @@ http://www.constructionmarketing.org/swot-analysis
 ### hiring 
 
 * http://www.workable.com/pricing
+* http://www.payscale.com Give indication in how many people are paid in the world
 
 ### Transportation service
 
