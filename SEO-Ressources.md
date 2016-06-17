@@ -33,6 +33,10 @@ http://backlinko.com/seo-tools
 * https://moz.com/researchtools
 * https://ahrefs.com 
 
+#### Keywords density..
+
+* http://www.infocaptor.com/bubble-my-page?url=http%3A%2F%2Fwww.openbricks.io&size=800
+
 ### Ads analysis
 * http://sitevaluecalculator.com/ Evaluate the ads value of a site
 
