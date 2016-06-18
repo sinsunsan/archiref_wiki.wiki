@@ -17,6 +17,8 @@
 * http://architecturelab.net/
 * http://inhabitat.com/
 * www.lecourrierdelarchitecte.com / France
+* http://www.dexigner.com
+* http://www.bdonline.co.uk/
 
 Recommandation of architecture sites.
 * http://www.quora.com/What-are-the-best-websites-for-architecture-students
