@@ -20,6 +20,11 @@
 * http://www.dexigner.com
 * http://www.bdonline.co.uk/
 
+
+### Database 
+
+* https://collectivehousingatlas.net
+
 Recommandation of architecture sites.
 * http://www.quora.com/What-are-the-best-websites-for-architecture-students
 
@@ -127,3 +132,8 @@ https://twitter.com/hashtag/architecturejobs?src=hash&vertical=default&f=tweets
 ### Architecture students
 
 * http://pitcrit.tumblr.com/
+
+
+### File conversion 
+
+* http://cadsofttools.com/pdf-to-dwg-online/
