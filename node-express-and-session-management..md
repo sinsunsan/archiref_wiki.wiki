@@ -1,1 +1,2 @@
-* http://www.webdeveasy.com/single-page-application-authentication/
+* http://www.webdeveasy.com/single-page-application-authentication
+* https://scotch.io/tutorials/implement-oauth-into-your-express-koa-or-hapi-applications-using-grant
