@@ -1,0 +1,1 @@
+* http://www.webdeveasy.com/single-page-application-authentication/
