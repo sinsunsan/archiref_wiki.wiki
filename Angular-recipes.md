@@ -156,3 +156,20 @@ function allServices(mod, r) {
 * http://stackoverflow.com/questions/25596399/set-element-focus-in-angular-way
 * https://github.com/angular-ui/ui-select/issues/100
 * https://www.emberex.com/programmatically-setting-focus-angularjs-way/
+
+
+### Prevent duplicate call with $rootScope.$on
+
+When navigating away from a scope, the old listener do not get destroyed so a duplicate call of $rootScope can end up by calling api request many times (the more we have navigating in the site, the more request are made). Of course we can use a bolean with a timer to prevent multiple calls, but it is not a clean way to do it. 
+
+Instead use the recipe described here
+``` js
+var destroyFoo;
+
+destroyFoo = $rootScope.$on('foo', function() {});
+
+$scope.$on('$destroy', function() {
+  destroyFoo(); // remove listener.
+});  
+```
+* http://stackoverflow.com/questions/19553598/angularjs-broadcast-repeating-execution-too-many-times
