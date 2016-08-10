@@ -160,7 +160,8 @@ function allServices(mod, r) {
 
 ### Prevent duplicate call with $rootScope.$on
 
-When navigating away from a scope, the old listener do not get destroyed so a duplicate call of $rootScope can end up by calling api request many times (the more we have navigating in the site, the more request are made). Of course we can use a bolean with a timer to prevent multiple calls, but it is not a clean way to do it. 
+When navigating away from a page, the old listeners do not get destroyed with the page scope. So a duplicate call of $rootScope can end up by calling api requests many times (the more we have navigated in the site, the many requests are made). Of course we can use a bolean with a timer to prevent multiple calls, but it is not a clean way to do it. 
+
 
 Instead use the recipe described here
 ``` js
