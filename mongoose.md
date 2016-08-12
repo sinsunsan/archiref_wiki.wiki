@@ -53,6 +53,12 @@ League.create(league, function(err, league) {
 * Problem of saving after having used populate
 https://www.npmjs.org/package/cascading-relations
 
+### Virtual field 
+
+Pseudo field to return information that are not stored in mongodb (for example the concatenation of first name + last name)
+
+https://futurestud.io/blog/understanding-virtuals-in-mongoose
+
 ### Best pratices
 
 * http://thecodebarbarian.wordpress.com/2013/06/06/61/
