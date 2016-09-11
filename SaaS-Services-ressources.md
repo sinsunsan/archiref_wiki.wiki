@@ -130,6 +130,7 @@ https://admin.typeform.com
 
 * https://cloud.gonitro.com
 * http://www.ilovepdf.com
+* https://smallpdf.com/pdf-to-ppt conversion pdf to ppt
 
 ### Automation, workflow
 
