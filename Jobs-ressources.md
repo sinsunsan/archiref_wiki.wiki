@@ -1,4 +1,8 @@
-# Remote jobs boards
+### Startups jobs 
+
+* http://www.welcometothejungle.co (FR)
+
+### Remote jobs boards
 
 * https://authenticjobs.com/
 * https://weworkremotely.com
