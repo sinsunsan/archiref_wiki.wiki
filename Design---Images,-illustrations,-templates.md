@@ -10,6 +10,8 @@
 * http://thestocks.im/ Super photos gratuites
 * https://www.pexels.com/search/architecture%20roof/
 * https://unsplash.com/search?keyword=architecture&button=
+* http://magdeleine.co/photo-vladimir-kudinov-n-673/
+* https://en.99designs.fr/blog/resources/public-domain-image-resources/
 
 ### Illustration (vector.....) 
 
