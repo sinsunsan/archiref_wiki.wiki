@@ -9,9 +9,10 @@
 * http://startupstockphotos.com/ Images of startups
 * http://thestocks.im/ Super photos gratuites
 * https://www.pexels.com/search/architecture%20roof/
-* https://unsplash.com/search?keyword=architecture&button=
-* http://magdeleine.co/photo-vladimir-kudinov-n-673/
+* https://unsplash.com/search?keyword=architecture&button= Haute res assez péchue
+* http://magdeleine.co/photo-vladimir-kudinov-n-673/ Photo un peu triste mais jolie
 * https://en.99designs.fr/blog/resources/public-domain-image-resources/
+* http://www.oldbookillustrations.com/illustrations/long-billed-curlew/ Old illustration images
 
 ### Illustration (vector.....) 
 
