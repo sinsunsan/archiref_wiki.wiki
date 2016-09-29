@@ -3,7 +3,10 @@
 * product hunt tools for designers
 https://www.producthunt.com/e/tools-for-designers
 * Agile designers : Collaborative ressources  hub for designers
-http://www.agiledesigners.com/#
+http://www.agiledesigners.com/#``
+* List of ressources for web design 
+http://www.socialmediatoday.com/technology-data/100-best-web-design-tools-ever-infographic?utm_content=buffer5adf0&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 
 ### Code snippet and inspirations 
 
