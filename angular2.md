@@ -22,3 +22,8 @@ https://chrome.google.com/webstore/detail/augury/elgalmkoelokbchhkhacckoklkejnhc
 ### Styling components 
 
 * http://blog.thoughtram.io/angular/2015/06/25/styling-angular-2-components.html
+
+
+### components & decorators 
+
+* https://www.sitepoint.com/angular-2-components-inputs-outputs/
