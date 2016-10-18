@@ -11,6 +11,10 @@ https://angular.io/docs/ts/latest/quickstart.html
 ```npm config set "@angular:registry" http://registry.npmjs.org/```
 Fix found [here](https://github.com/rlidwka/sinopia/issues/399)
 
+### Tools for angular 2 
+
+* Augury (the equivalent of batarang) 
+https://chrome.google.com/webstore/detail/augury/elgalmkoelokbchhkhacckoklkejnhcd?hl=en-US
 
 ### Libs for angular 2 
 * Angular2 + firebase : https://github.com/angular/angularfire2
