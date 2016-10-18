@@ -18,3 +18,7 @@ https://chrome.google.com/webstore/detail/augury/elgalmkoelokbchhkhacckoklkejnhc
 
 ### Libs for angular 2 
 * Angular2 + firebase : https://github.com/angular/angularfire2
+
+### Styling components 
+
+* http://blog.thoughtram.io/angular/2015/06/25/styling-angular-2-components.html
