@@ -25,6 +25,7 @@
 * http://press.codes/downloads/elusive-icons-webfont/
 * http://iconmonstr.com/
 * http://glyph.smarticons.co/
+* Linea icon (700 icons) http://linea.io/ CC-BY licence
 
 
 ### Fonts howto
