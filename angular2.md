@@ -27,3 +27,8 @@ https://chrome.google.com/webstore/detail/augury/elgalmkoelokbchhkhacckoklkejnhc
 ### components & decorators 
 
 * https://www.sitepoint.com/angular-2-components-inputs-outputs/
+
+
+### Typescript, dart, ES5... 
+
+* https://alfonsopresa.wordpress.com/2015/08/29/creating-angular-2-applications-with-plain-old-javascript-es5/
