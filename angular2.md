@@ -28,6 +28,9 @@ https://chrome.google.com/webstore/detail/augury/elgalmkoelokbchhkhacckoklkejnhc
 
 * https://www.sitepoint.com/angular-2-components-inputs-outputs/
 
+### Server prerender : universal architecture express + angular
+
+* http://blog.angular-university.io/angular-2-universal-meet-the-internet-of-the-future-seo-friendly-single-page-web-apps/
 
 ### Typescript, dart, ES5... 
 
