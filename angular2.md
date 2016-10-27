@@ -7,6 +7,13 @@
 
 https://angular.io/docs/ts/latest/quickstart.html
 
+#### Libraries includedin angular 2 starter
+
+* https://github.com/angular/zone.js/ Come from Dart : A Zone is an execution context that persists across async tasks. You can think of it as thread-local storage for JavaScript VMs.
+* https://github.com/johnpapa/lite-server A light weight node js server for develpement 
+* https://github.com/systemjs/systemjs Universal module loader (ES6, commonJs...) (in the browser, in the server)
+
+
 * To fix a npm problem need to type 
 ```npm config set "@angular:registry" http://registry.npmjs.org/```
 Fix found [here](https://github.com/rlidwka/sinopia/issues/399)
