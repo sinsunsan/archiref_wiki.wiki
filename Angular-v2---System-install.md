@@ -1,3 +1,4 @@
-* Install TSD to manage typings of libraries      
-https://github.com/DefinitelyTyped/tsd
-```npm install tsd -g```
+* Install Typings to manage typings of libraries      
+https://github.com/typings/typings
+```npm install typings --global```
+
