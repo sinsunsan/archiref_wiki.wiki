@@ -14,6 +14,8 @@ https://angular.io/docs/ts/latest/quickstart.html
 * https://github.com/systemjs/systemjs Universal module loader (ES6, commonJs...) (in the browser, in the server)
 * https://www.npmjs.com/package/reflect-metadata Polyfill to add ES7 decorator functionality right now
 * https://github.com/Reactive-Extensions/RxJS Libraries de detect changes in the page.... 
+* https://github.com/typings/typings Typescript definition sharing....
+* 
 
 * To fix a npm problem need to type 
 ```npm config set "@angular:registry" http://registry.npmjs.org/```
