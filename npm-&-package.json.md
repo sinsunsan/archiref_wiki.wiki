@@ -1,3 +1,5 @@
+* Shorter npm syntax https://futurestud.io/tutorials/npm-quick-tips-2-use-shortcuts-to-install-packages
+
 * http://stackoverflow.com/questions/22343224/difference-between-tilde-and-caret-in-package-json
 
 ^ update till new 1.x.x
