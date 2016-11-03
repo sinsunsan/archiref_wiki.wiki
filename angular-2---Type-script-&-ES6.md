@@ -5,7 +5,11 @@
 
 ## Typescript 
 
-Typescript is Microsoft’s extension of JS that comes with powerful type checking abilities and object oriented features. Both Angular 2 and Ionic 2 use TypeScript.
+http://learnangular2.com/es6/
+
+> Typescript is Microsoft’s extension of JS that comes with powerful type checking abilities and object oriented features. Both Angular 2 and Ionic 2 use TypeScript.
+
+> If you’d like to develop with “plain” ES6 and ES7, you can use Babel, the “compiler for writing next generation JavaScript.” If you’d like to use Ionic and Angular, we recommend TypeScript which will provide similar features as babel, with extra type checking if you choose to use it.
 
 
 ### Class in typescript 
