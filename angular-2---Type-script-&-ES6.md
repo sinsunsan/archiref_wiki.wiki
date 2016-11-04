@@ -4,9 +4,10 @@
 
 Named import of several named export
 
-```import { square, diag } from 'lib';````
+```import { square, diag } from 'lib';```
 * http://webpack.github.io/docs/motivation.html
 Modules types as  described by web pack documentation
+
 * <script>-tag style (without a module system)
 * CommonJS
 * AMD and some dialects of it
