@@ -1,6 +1,11 @@
 ### ES6....
 
 * Javascript modules syntax (one module = 1 file) http://exploringjs.com/es6/ch_modules.html
+
+Named import of several named export
+
+```import { square, diag } from 'lib';````
+
 * a clear explanation of why there is so much version of modern javascripts http://learnangular2.com/es6/
 * https://angular-2-training-book.rangle.io/handout/features/es6.html
 
