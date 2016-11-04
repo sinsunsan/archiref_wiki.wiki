@@ -19,6 +19,13 @@ Modules types as  described by web pack documentation
 * Very clear ES6 with webpack and babel configuration 
 https://leanpub.com/setting-up-es6/read#sec_webpack-babel
 
+How does this compare to JSPM/SystemJS?
+
+
+### JSPM vs ROLLUP 
+
+`JSPM is awesome, and it uses Rollup in its builder! In addition to bundling modules, it also combines a repository with a package manager and a client-side module loader. JSPM allows you to use any module format and even develop without a build step, so it's a great choice for creating applications. Stand-alone Rollup doesn't use the complex SystemJS format, making it a better choice for creating libraries.`
+
 ## Typescript 
 
 http://learnangular2.com/es6/
