@@ -6,4 +6,4 @@ http://stackoverflow.com/questions/8957862/how-to-upgrade-git-to-latest-version-
 
 * Node js and NPM 
 * Iterm 2 new terminal 
-* Set up a .bash_profile that `source ~/.bashrc`
+* Set up a .bash_profile that `source ~/.bashrc` to have custom settings in terminal
