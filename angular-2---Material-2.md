@@ -6,3 +6,6 @@ https://github.com/angular/material2
 
 * A getting started guide    
 https://github.com/angular/material2/blob/master/GETTING_STARTED.md
+
+* Main code
+https://github.com/angular/material2/tree/master/src/lib
