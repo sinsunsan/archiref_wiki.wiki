@@ -1,11 +1,14 @@
 * An example app that use material component    
 https://github.com/jelbourn/material2-app
 
-* The main lib    
+* The main lib      
 https://github.com/angular/material2
 
-* A getting started guide    
+* A getting started guide        
 https://github.com/angular/material2/blob/master/GETTING_STARTED.md
 
-* Main code
+* Main code    
 https://github.com/angular/material2/tree/master/src/lib
+
+* Feature status    
+https://github.com/angular/material2#feature-status
