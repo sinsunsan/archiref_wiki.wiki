@@ -4,7 +4,8 @@ Animation
 ### CSS Frameworks 
 * http://tachyons.io/
 * https://v4-alpha.getbootstrap.com
-* http://materializecss.com/
+* http://materializecss.com
+* http://foundation.zurb.com/
 
 ### Add on to bootstrap 
 
