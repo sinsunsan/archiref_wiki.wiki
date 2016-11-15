@@ -1,3 +1,9 @@
+### n & nvm : utilies to manage node install and multiple versions 
+
+* https://nodecasts.io/update-node-js/
+
+
+### Others
 * http://benznext.com/completely-uninstall-node-js-from-mac-os-x/
 
 Fix permission problems for home brew
