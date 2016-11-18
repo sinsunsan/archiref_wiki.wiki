@@ -2,3 +2,5 @@
 * The contributed typings to popular javascript libraries https://github.com/DefinitelyTyped/DefinitelyTyped
 * a problem  to update typings definition with npm 
 http://stackoverflow.com/questions/38533761/how-to-manually-update-a-deprecated-typings-package
+* Typings  without typings command ? 
+http://stackoverflow.com/questions/39488970/how-to-fix-typings-warn-deprecated-9-9-2016-registrydt-errors
