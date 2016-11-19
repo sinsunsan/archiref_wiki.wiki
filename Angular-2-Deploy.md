@@ -1,0 +1,1 @@
+* Serving with apache 2 / https://github.com/mgechev/angular-seed/wiki/Deploying-prod-build-to-Apache-2
