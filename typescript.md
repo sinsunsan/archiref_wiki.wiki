@@ -4,3 +4,5 @@
 http://stackoverflow.com/questions/38533761/how-to-manually-update-a-deprecated-typings-package
 * Typings  without typings command ? 
 http://stackoverflow.com/questions/39488970/how-to-fix-typings-warn-deprecated-9-9-2016-registrydt-errors
+* how to fix the duplicate definition problem 
+ http://blog.mgechev.com/2016/03/28/ambient-type-definitions-duplicate-identifier-typescript-fix/
