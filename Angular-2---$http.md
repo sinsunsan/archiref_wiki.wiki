@@ -1,0 +1,1 @@
+http://www.metaltoad.com/blog/angular-2-http-observables Multiple requests query with observables
