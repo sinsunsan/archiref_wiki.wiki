@@ -1,0 +1,1 @@
+* http://vsavkin.tumblr.com/post/146722301646/angular-router-empty-paths-componentless-routes
