@@ -1,11 +1,13 @@
-* More infos about airtbale query format 
+* More infos about air-table query format 
 https://github.com/Airtable/airtable.js/blob/master/lib/query.js#L96
 
 * A blog post explaining some changes (feb 2016) to the api client 
 http://blog.airtable.com/post/138484080527/the-right-sort-of-api-updates
 
+* a ui allowing to quickly url encode parameters
 
-### More explicit documentation 
+
+### API query usage
 
 In all example {tableId} is to replace by your table Id
 
