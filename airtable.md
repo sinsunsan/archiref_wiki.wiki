@@ -1,5 +1,8 @@
-More infos about airtbale query format 
+* More infos about airtbale query format 
 https://github.com/Airtable/airtable.js/blob/master/lib/query.js#L96
+
+* A blog post explaining some changes (feb 2016) to the api client 
+http://blog.airtable.com/post/138484080527/the-right-sort-of-api-updates
 
 
 ### More explicit documentation 
