@@ -4,3 +4,6 @@
 * passsing optional parameters to a route 
 https://angular-2-training-book.rangle.io/handout/routing/query_params.html
 * router official doc https://angular.io/docs/ts/latest/guide/router.html
+
+## Ui router ? 
+* https://julienrenaux.fr/talks-src/2016/angular2-router-vs-ui-router/#/9/2
