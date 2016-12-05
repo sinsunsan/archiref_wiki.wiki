@@ -7,3 +7,8 @@ https://angular-2-training-book.rangle.io/handout/routing/query_params.html
 
 ## Ui router ? 
 * https://julienrenaux.fr/talks-src/2016/angular2-router-vs-ui-router/#/9/2
+
+
+### Matrix params vs request params 
+
+* http://stackoverflow.com/questions/2048121/url-matrix-parameters-vs-request-parameters
