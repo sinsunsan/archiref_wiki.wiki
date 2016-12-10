@@ -1,1 +1,0 @@
-* http://blog.angular-university.io/angular-2-firebase/
