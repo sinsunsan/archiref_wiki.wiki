@@ -27,3 +27,18 @@ env: flex
 skip_files:
  - ^node_modules$
 ```
+
+### How to deploy
+
+* Using gcloud 
+* Using an api with routes likes 
+POST https://www.googleapis.com/deploymentmanager/v2/projects/myproject/global/deployments
+````
+ "name": "example-config-with-templates",
+ "target": {
+  "config": {
+   "content": "resources:\n- name: vm-created-by-cloud-config\n  type: compute.v1.instance\n  properties:\n    zone: us-central1-a\n    machineType: https://www.googleapis.com/compute/v1/projects/myproject/zones/us-central1-a/machineTypes/n1-standard-1\n    disks:\n    - deviceName: boot\n      type: PERSISTENT\n      boot: true\n      autoDelete: true\n      initializeParams:\n        diskName: disk-created-by-cloud-config\n        sourceImage: https://www.googleapis.com/compute/v1/projects/debian-cloud/global/images/debian-7-wheezy-v20151104\n    networkInterfaces:\n    - network: https://www.googleapis.com/compute/v1/projects/myproject/global/networks/default\n"
+  }
+ }
+}
+```
