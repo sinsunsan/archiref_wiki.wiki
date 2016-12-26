@@ -44,3 +44,7 @@ and a payload like that
  }
 }
 ```
+
+Once apps have been deployed in a given project, the deployement will appear on a project per project basis 
+https://console.cloud.google.com/deployments?project=bookshelf-153721
+where project=bookshelf-153721 is the name of the project
