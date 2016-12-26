@@ -30,9 +30,11 @@ skip_files:
 
 ### How to deploy
 
-* Using gcloud 
-* Using an api with routes likes 
+* Using gcloud : easier as it use  a clear and very readable yaml file
+
+* Using an api with routes like
 POST https://www.googleapis.com/deploymentmanager/v2/projects/myproject/global/deployments
+and a payload like that
 ````
  "name": "example-config-with-templates",
  "target": {
