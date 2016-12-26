@@ -1,7 +1,7 @@
 * `gcloud auth list`
 
 Credentialed Accounts:
- - lucas.sebastien@gmail.com ACTIVE
+ - youremail@gmail.com ACTIVE
 To set the active account, run:
     $ gcloud config set account `ACCOUNT`
 
