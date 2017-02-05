@@ -1,5 +1,8 @@
 ### Icons 
 
+### Avatar 
+
+* http://www.tinygraphs.com/#?name=ssss&shape=spaceinvaders&theme=summerwarmth&numcolors=4#tryitout
 #### Fonts app 
 
 * http://app.fontastic.me / New tool like icon moon but better with a free plan of 5000 PV / month with CDN
